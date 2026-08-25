@@ -1,0 +1,53 @@
+{
+  "id": 131705,
+  "title": "삼총사",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131705?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "number"
+  ],
+  "starter": "def solution(number):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          -2,
+          3,
+          0,
+          2,
+          -5
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        [
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "expected": 0
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": 298515,
+  "title": "잡은 물고기 중 가장 큰 물고기의 길이 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/298515?language=mysql",
+  "level": 1,
+  "part": "SUM, MAX, MIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "FISH_INFO",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "FISH_TYPE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "LENGTH",
+          "type": "FLOAT",
+          "nullable": true
+        },
+        {
+          "name": "TIME",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FISH_INFO": {
+          "columns": [
+            "ID",
+            "FISH_TYPE",
+            "LENGTH",
+            "TIME"
+          ],
+          "rows": [
+            [
+              0,
+              0,
+              13.37,
+              "2021/12/04"
+            ],
+            [
+              1,
+              0,
+              50.0,
+              "2020/03/07"
+            ],
+            [
+              2,
+              0,
+              40.0,
+              "2020/03/07"
+            ],
+            [
+              3,
+              1,
+              43.33,
+              "2022/03/09"
+            ],
+            [
+              4,
+              1,
+              null,
+              "2022/04/08"
+            ],
+            [
+              5,
+              2,
+              32.0,
+              "2020/04/28"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "MAX_LENGTH"
+        ],
+        "rows": [
+          [
+            "50.00cm"
+          ]
+        ]
+      }
+    }
+  ]
+}

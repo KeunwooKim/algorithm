@@ -1,0 +1,75 @@
+{
+  "id": 258712,
+  "title": "가장 많이 받은 선물",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/258712?language=python3",
+  "level": 1,
+  "part": "2024 KAKAO WINTER INTERNSHIP",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "friends",
+    "gifts"
+  ],
+  "starter": "def solution(friends, gifts):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "muzi",
+          "ryan",
+          "frodo",
+          "neo"
+        ],
+        [
+          "muzi frodo",
+          "muzi frodo",
+          "ryan muzi",
+          "ryan muzi",
+          "ryan muzi",
+          "frodo muzi",
+          "frodo ryan",
+          "neo muzi"
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          "joy",
+          "brad",
+          "alessandro",
+          "conan",
+          "david"
+        ],
+        [
+          "alessandro brad",
+          "alessandro joy",
+          "alessandro conan",
+          "david alessandro",
+          "alessandro david"
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "a b",
+          "b a",
+          "c a",
+          "a c",
+          "a c",
+          "c a"
+        ]
+      ],
+      "expected": 0
+    }
+  ]
+}

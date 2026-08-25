@@ -1,0 +1,52 @@
+{
+  "id": 68644,
+  "title": "두 개 뽑아서 더하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/68644?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌1",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "numbers"
+  ],
+  "starter": "def solution(numbers):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          2,
+          1,
+          3,
+          4,
+          1
+        ]
+      ],
+      "expected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "args": [
+        [
+          5,
+          0,
+          2,
+          7
+        ]
+      ],
+      "expected": [
+        2,
+        5,
+        7,
+        9,
+        12
+      ]
+    }
+  ]
+}

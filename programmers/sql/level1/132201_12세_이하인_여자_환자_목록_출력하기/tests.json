@@ -1,0 +1,168 @@
+{
+  "id": 132201,
+  "title": "12세 이하인 여자 환자 목록 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/132201?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "PATIENT",
+      "columns": [
+        {
+          "name": "PT_NO",
+          "type": "VARCHAR(10)",
+          "nullable": false
+        },
+        {
+          "name": "PT_NAME",
+          "type": "VARCHAR(20)",
+          "nullable": false
+        },
+        {
+          "name": "GEND_CD",
+          "type": "VARCHAR(1)",
+          "nullable": false
+        },
+        {
+          "name": "AGE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "TLNO",
+          "type": "VARCHAR(50)",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "PATIENT": {
+          "columns": [
+            "PT_NO",
+            "PT_NAME",
+            "GEND_CD",
+            "AGE",
+            "TLNO"
+          ],
+          "rows": [
+            [
+              "PT22000003",
+              "브라운",
+              "M",
+              18,
+              "01031246641"
+            ],
+            [
+              "PT22000004",
+              "크롱",
+              "M",
+              7,
+              null
+            ],
+            [
+              "PT22000006",
+              "뽀뽀",
+              "W",
+              8,
+              null
+            ],
+            [
+              "PT22000009",
+              "한나",
+              "W",
+              12,
+              "01032323117"
+            ],
+            [
+              "PT22000012",
+              "뿡뿡이",
+              "M",
+              5,
+              null
+            ],
+            [
+              "PT22000013",
+              "크리스",
+              "M",
+              30,
+              "01059341192"
+            ],
+            [
+              "PT22000014",
+              "토프",
+              "W",
+              22,
+              "01039458213"
+            ],
+            [
+              "PT22000018",
+              "안나",
+              "W",
+              11,
+              null
+            ],
+            [
+              "PT22000019",
+              "바라",
+              "W",
+              10,
+              "01079068799"
+            ],
+            [
+              "PT22000021",
+              "릴로",
+              "W",
+              33,
+              "01023290767"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "PT_NAME",
+          "PT_NO",
+          "GEND_CD",
+          "AGE",
+          "TLNO"
+        ],
+        "rows": [
+          [
+            "한나",
+            "PT22000009",
+            "W",
+            12,
+            "01032323117"
+          ],
+          [
+            "안나",
+            "PT22000018",
+            "W",
+            11,
+            "NONE"
+          ],
+          [
+            "바라",
+            "PT22000019",
+            "W",
+            10,
+            "01079068799"
+          ],
+          [
+            "뽀뽀",
+            "PT22000006",
+            "W",
+            8,
+            "NONE"
+          ]
+        ]
+      }
+    }
+  ]
+}

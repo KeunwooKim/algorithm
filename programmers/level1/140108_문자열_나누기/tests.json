@@ -1,0 +1,34 @@
+{
+  "id": 140108,
+  "title": "문자열 나누기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/140108?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "banana"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "abracadabra"
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        "aaabbaccccabba"
+      ],
+      "expected": 3
+    }
+  ]
+}

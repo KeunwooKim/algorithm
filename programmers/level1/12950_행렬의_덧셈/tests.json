@@ -1,0 +1,79 @@
+{
+  "id": 12950,
+  "title": "행렬의 덧셈",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12950?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "arr1",
+    "arr2"
+  ],
+  "starter": "def solution(arr1, arr2):\n    answer = [[]]\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          9
+        ]
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ]
+    }
+  ]
+}

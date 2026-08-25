@@ -1,10 +1,13 @@
 # programmers
 
-프로그래머스 코딩테스트 연습 풀이를 난이도별로 모아 둡니다.
+프로그래머스 코딩테스트 연습 풀이입니다.
 
-- 코딩테스트 연습: `level1` ~ `level5`
-- SQL 고득점 Kit: `sql/level1` ~ `sql/level4`
+Level 1은 문제 페이지의 **입출력 예**를 `tests.json`으로 받아 두었습니다.
 
-파일 이름: `{문제번호}_{문제이름}.{확장자}`
+```bash
+python scripts/run_tests.py
+python scripts/run_tests.py 42576
+```
 
-템플릿: [`../templates/solution.py`](../templates/solution.py), [`../templates/solution.sql`](../templates/solution.sql)
+- Python: `level1/{번호}_{이름}/solution.py`
+- SQL: `sql/level1/{번호}_{이름}/solution.sql` (로컬은 SQLite로 예시 테이블만 검사)

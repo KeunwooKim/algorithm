@@ -1,0 +1,42 @@
+{
+  "id": 12982,
+  "title": "예산",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12982?language=python3",
+  "level": 1,
+  "part": "Summer/Winter Coding(~2018)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "d",
+    "budget"
+  ],
+  "starter": "def solution(d, budget):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          3,
+          2,
+          5,
+          4
+        ],
+        9
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        [
+          2,
+          2,
+          3,
+          3
+        ],
+        10
+      ],
+      "expected": 4
+    }
+  ]
+}

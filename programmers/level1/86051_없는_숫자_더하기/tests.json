@@ -1,0 +1,45 @@
+{
+  "id": 86051,
+  "title": "없는 숫자 더하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/86051?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌3",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "numbers"
+  ],
+  "starter": "def solution(numbers):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          0
+        ]
+      ],
+      "expected": 14
+    },
+    {
+      "args": [
+        [
+          5,
+          8,
+          4,
+          0,
+          6,
+          7,
+          9
+        ]
+      ],
+      "expected": 6
+    }
+  ]
+}

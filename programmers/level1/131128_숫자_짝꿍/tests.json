@@ -1,0 +1,52 @@
+{
+  "id": 131128,
+  "title": "숫자 짝꿍",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131128?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "X",
+    "Y"
+  ],
+  "starter": "def solution(X, Y):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "100",
+        "2345"
+      ],
+      "expected": "-1"
+    },
+    {
+      "args": [
+        "100",
+        "203045"
+      ],
+      "expected": "0"
+    },
+    {
+      "args": [
+        "100",
+        "123450"
+      ],
+      "expected": "10"
+    },
+    {
+      "args": [
+        "12321",
+        "42531"
+      ],
+      "expected": "321"
+    },
+    {
+      "args": [
+        "5525",
+        "1255"
+      ],
+      "expected": "552"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": 72410,
+  "title": "신규 아이디 추천",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/72410?language=python3",
+  "level": 1,
+  "part": "2021 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "new_id"
+  ],
+  "starter": "def solution(new_id):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "...!@BaT#*..y.abcdefghijklm"
+      ],
+      "expected": "bat.y.abcdefghi"
+    },
+    {
+      "args": [
+        "z-+.^."
+      ],
+      "expected": "z--"
+    },
+    {
+      "args": [
+        "=.="
+      ],
+      "expected": "aaa"
+    },
+    {
+      "args": [
+        "123_.def"
+      ],
+      "expected": "123_.def"
+    },
+    {
+      "args": [
+        "abcdefghijklmn.p"
+      ],
+      "expected": "abcdefghijklmn"
+    }
+  ]
+}

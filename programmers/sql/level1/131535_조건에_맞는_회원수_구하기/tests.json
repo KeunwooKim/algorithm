@@ -1,0 +1,105 @@
+{
+  "id": 131535,
+  "title": "조건에 맞는 회원수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131535?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "USER_INFO",
+      "columns": [
+        {
+          "name": "USER_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "GENDER",
+          "type": "TINYINT(1)",
+          "nullable": true
+        },
+        {
+          "name": "AGE",
+          "type": "INTEGER",
+          "nullable": true
+        },
+        {
+          "name": "JOINED",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "USER_INFO": {
+          "columns": [
+            "USER_ID",
+            "GENDER",
+            "AGE",
+            "JOINED"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              26,
+              "2021-10-05"
+            ],
+            [
+              2,
+              0,
+              null,
+              "2021-11-25"
+            ],
+            [
+              3,
+              1,
+              22,
+              "2021-11-30"
+            ],
+            [
+              4,
+              0,
+              31,
+              "2021-12-03"
+            ],
+            [
+              5,
+              0,
+              28,
+              "2021-12-16"
+            ],
+            [
+              6,
+              1,
+              24,
+              "2022-01-03"
+            ],
+            [
+              7,
+              1,
+              null,
+              "2022-01-09"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "USERS"
+        ],
+        "rows": [
+          [
+            3
+          ]
+        ]
+      }
+    }
+  ]
+}

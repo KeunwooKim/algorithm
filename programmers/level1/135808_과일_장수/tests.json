@@ -1,0 +1,55 @@
+{
+  "id": 135808,
+  "title": "과일 장수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/135808?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "k",
+    "m",
+    "score"
+  ],
+  "starter": "def solution(k, m, score):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        4,
+        [
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      "expected": 8
+    },
+    {
+      "args": [
+        4,
+        3,
+        [
+          4,
+          1,
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          4,
+          2
+        ]
+      ],
+      "expected": 33
+    }
+  ]
+}

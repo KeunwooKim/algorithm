@@ -1,0 +1,47 @@
+{
+  "id": 76501,
+  "title": "음양 더하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/76501?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌2",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "absolutes",
+    "signs"
+  ],
+  "starter": "def solution(absolutes, signs):\n    answer = 123456789\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          4,
+          7,
+          12
+        ],
+        [
+          true,
+          false,
+          true
+        ]
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          false,
+          false,
+          true
+        ]
+      ],
+      "expected": 0
+    }
+  ]
+}

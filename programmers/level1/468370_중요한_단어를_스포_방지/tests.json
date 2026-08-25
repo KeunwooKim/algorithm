@@ -1,0 +1,57 @@
+{
+  "id": 468370,
+  "title": "중요한 단어를 스포 방지",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/468370?language=python3",
+  "level": 1,
+  "part": "2025 카카오 하반기 1차",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "message",
+    "spoiler_ranges"
+  ],
+  "starter": "def solution(message, spoiler_ranges):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "here is muzi here is a secret message",
+        [
+          [
+            0,
+            3
+          ],
+          [
+            23,
+            28
+          ]
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        "my phone number is 01012345678 and may i have your phone number",
+        [
+          [
+            5,
+            5
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            34,
+            40
+          ],
+          [
+            53,
+            59
+          ]
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

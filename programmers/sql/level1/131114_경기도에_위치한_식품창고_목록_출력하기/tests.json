@@ -1,0 +1,122 @@
+{
+  "id": 131114,
+  "title": "경기도에 위치한 식품창고 목록 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131114?language=mysql",
+  "level": 1,
+  "part": "IS NULL",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "FOOD_WAREHOUSE",
+      "columns": [
+        {
+          "name": "WAREHOUSE_ID",
+          "type": "VARCHAR(10)",
+          "nullable": false
+        },
+        {
+          "name": "WAREHOUSE_NAME",
+          "type": "VARCHAR(20)",
+          "nullable": false
+        },
+        {
+          "name": "ADDRESS",
+          "type": "VARCHAR(100)",
+          "nullable": true
+        },
+        {
+          "name": "TLNO",
+          "type": "VARCHAR(20)",
+          "nullable": true
+        },
+        {
+          "name": "FREEZER_YN",
+          "type": "VARCHAR(1)",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FOOD_WAREHOUSE": {
+          "columns": [
+            "WAREHOUSE_ID",
+            "WAREHOUSE_NAME",
+            "ADDRESS",
+            "TLNO",
+            "FREEZER_YN"
+          ],
+          "rows": [
+            [
+              "WH0001",
+              "창고_경기1",
+              "경기도 안산시 상록구 용담로 141",
+              "031-152-1332",
+              "Y"
+            ],
+            [
+              "WH0002",
+              "창고_충북1",
+              "충청북도 진천군 진천읍 씨제이로 110",
+              "043-623-9900",
+              "Y"
+            ],
+            [
+              "WH0003",
+              "창고_경기2",
+              "경기도 이천시 마장면 덕평로 811",
+              "031-221-7241",
+              null
+            ],
+            [
+              "WH0004",
+              "창고_경기3",
+              "경기도 김포시 대곶면 율생중앙로205번길",
+              "031-671-1900",
+              "N"
+            ],
+            [
+              "WH0005",
+              "창고_충남1",
+              "충청남도 천안시 동남구 광덕면 신덕리1길 9",
+              "041-876-5421",
+              "Y"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "WAREHOUSE_ID",
+          "WAREHOUSE_NAME",
+          "ADDRESS",
+          "FREEZER_YN"
+        ],
+        "rows": [
+          [
+            "WH0001",
+            "창고_경기1",
+            "경기도 안산시 상록구 용담로 141",
+            "Y"
+          ],
+          [
+            "WH0003",
+            "창고_경기2",
+            "경기도 이천시 마장면 덕평로 811",
+            "N"
+          ],
+          [
+            "WH0004",
+            "창고_경기3",
+            "경기도 김포시 대곶면 율생중앙로205번길",
+            "N"
+          ]
+        ]
+      }
+    }
+  ]
+}

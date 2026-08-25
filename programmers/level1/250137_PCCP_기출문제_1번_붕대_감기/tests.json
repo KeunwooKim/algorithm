@@ -1,0 +1,118 @@
+{
+  "id": 250137,
+  "title": "[PCCP 기출문제] 1번 / 붕대 감기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250137?language=python3",
+  "level": 1,
+  "part": "PCCP 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "bandage",
+    "health",
+    "attacks"
+  ],
+  "starter": "def solution(bandage, health, attacks):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          5,
+          1,
+          5
+        ],
+        30,
+        [
+          [
+            2,
+            10
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        [
+          3,
+          2,
+          7
+        ],
+        20,
+        [
+          [
+            1,
+            15
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "args": [
+        [
+          4,
+          2,
+          7
+        ],
+        20,
+        [
+          [
+            1,
+            15
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "expected": -1
+    },
+    {
+      "args": [
+        [
+          1,
+          1,
+          1
+        ],
+        5,
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

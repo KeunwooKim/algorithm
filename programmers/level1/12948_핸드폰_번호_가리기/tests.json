@@ -1,0 +1,28 @@
+{
+  "id": 12948,
+  "title": "핸드폰 번호 가리기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12948?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "phone_number"
+  ],
+  "starter": "def solution(phone_number):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "01033334444"
+      ],
+      "expected": "*******4444"
+    },
+    {
+      "args": [
+        "027778888"
+      ],
+      "expected": "*****8888"
+    }
+  ]
+}

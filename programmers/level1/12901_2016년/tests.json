@@ -1,0 +1,24 @@
+{
+  "id": 12901,
+  "title": "2016년",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12901?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "a",
+    "b"
+  ],
+  "starter": "def solution(a, b):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        5,
+        24
+      ],
+      "expected": "TUE"
+    }
+  ]
+}

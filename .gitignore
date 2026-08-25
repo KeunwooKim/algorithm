@@ -38,3 +38,6 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# 프로그래머스 문제 HTML 캐시 (원문)
+programmers/.cache/

@@ -1,0 +1,38 @@
+{
+  "id": 12926,
+  "title": "시저 암호",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12926?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s",
+    "n"
+  ],
+  "starter": "def solution(s, n):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "AB",
+        1
+      ],
+      "expected": "BC"
+    },
+    {
+      "args": [
+        "z",
+        1
+      ],
+      "expected": "a"
+    },
+    {
+      "args": [
+        "a B z",
+        4
+      ],
+      "expected": "e F d"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": 178871,
+  "title": "달리기 경주",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/178871?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "players",
+    "callings"
+  ],
+  "starter": "def solution(players, callings):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "mumu",
+          "soe",
+          "poe",
+          "kai",
+          "mine"
+        ],
+        [
+          "kai",
+          "kai",
+          "mine",
+          "mine"
+        ]
+      ],
+      "expected": [
+        "mumu",
+        "kai",
+        "mine",
+        "soe",
+        "poe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": 59404,
+  "title": "여러 기준으로 정렬하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59404?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ANIMAL_INS",
+      "columns": [
+        {
+          "name": "ANIMAL_ID",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "ANIMAL_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "DATETIME",
+          "type": "DATETIME",
+          "nullable": false
+        },
+        {
+          "name": "INTAKE_CONDITION",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "NAME",
+          "type": "VARCHAR(N)",
+          "nullable": true
+        },
+        {
+          "name": "SEX_UPON_INTAKE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ANIMAL_INS": {
+          "columns": [
+            "ANIMAL_ID",
+            "ANIMAL_TYPE",
+            "DATETIME",
+            "INTAKE_CONDITION",
+            "NAME",
+            "SEX_UPON_INTAKE"
+          ],
+          "rows": [
+            [
+              "A349996",
+              "Cat",
+              "2018-01-22 14:32:00",
+              "Normal",
+              "Sugar",
+              "Neutered Male"
+            ],
+            [
+              "A350276",
+              "Cat",
+              "2017-08-13 13:50:00",
+              "Normal",
+              "Jewel",
+              "Spayed Female"
+            ],
+            [
+              "A396810",
+              "Dog",
+              "2016-08-22 16:13:00",
+              "Injured",
+              "Raven",
+              "Spayed Female"
+            ],
+            [
+              "A410668",
+              "Cat",
+              "2015-11-19 13:41:00",
+              "Normal",
+              "Raven",
+              "Spayed Female"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ANIMAL_ID",
+          "NAME",
+          "DATETIME"
+        ],
+        "rows": [
+          [
+            "A350276",
+            "Jewel",
+            "2017-08-13 13:50:00"
+          ],
+          [
+            "A396810",
+            "Raven",
+            "2016-08-22 16:13:00"
+          ],
+          [
+            "A410668",
+            "Raven",
+            "2015-11-19 13:41:00"
+          ],
+          [
+            "A349996",
+            "Sugar",
+            "2018-01-22 14:32:00"
+          ]
+        ]
+      }
+    }
+  ]
+}

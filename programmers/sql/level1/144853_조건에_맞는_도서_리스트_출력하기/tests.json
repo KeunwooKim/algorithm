@@ -1,0 +1,110 @@
+{
+  "id": 144853,
+  "title": "\t조건에 맞는 도서 리스트 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/144853?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "BOOK",
+      "columns": [
+        {
+          "name": "BOOK_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CATEGORY",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "AUTHOR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PUBLISHED_DATE",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "BOOK": {
+          "columns": [
+            "BOOK_ID",
+            "CATEGORY",
+            "AUTHOR_ID",
+            "PRICE",
+            "PUBLISHED_DATE"
+          ],
+          "rows": [
+            [
+              1,
+              "인문",
+              1,
+              10000,
+              "2020-01-01"
+            ],
+            [
+              2,
+              "경제",
+              2,
+              9000,
+              "2021-02-05"
+            ],
+            [
+              3,
+              "인문",
+              2,
+              11000,
+              "2021-04-11"
+            ],
+            [
+              4,
+              "인문",
+              3,
+              10000,
+              "2021-03-15"
+            ],
+            [
+              5,
+              "생활",
+              1,
+              12000,
+              "2021-01-10"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "BOOK_ID",
+          "PUBLISHED_DATE"
+        ],
+        "rows": [
+          [
+            4,
+            "2021-03-15"
+          ],
+          [
+            3,
+            "2021-04-11"
+          ]
+        ]
+      }
+    }
+  ]
+}

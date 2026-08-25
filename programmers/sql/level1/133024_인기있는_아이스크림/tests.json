@@ -1,0 +1,150 @@
+{
+  "id": 133024,
+  "title": "인기있는 아이스크림",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/133024?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "FIRST_HALF",
+      "columns": [
+        {
+          "name": "SHIPMENT_ID",
+          "type": "INT(N)",
+          "nullable": false
+        },
+        {
+          "name": "FLAVOR",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "TOTAL_ORDER",
+          "type": "INT(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FIRST_HALF": {
+          "columns": [
+            "SHIPMENT_ID",
+            "FLAVOR",
+            "TOTAL_ORDER"
+          ],
+          "rows": [
+            [
+              101,
+              "chocolate",
+              3200
+            ],
+            [
+              102,
+              "vanilla",
+              2800
+            ],
+            [
+              103,
+              "mint_chocolate",
+              1700
+            ],
+            [
+              104,
+              "caramel",
+              2600
+            ],
+            [
+              105,
+              "white_chocolate",
+              3100
+            ],
+            [
+              106,
+              "peach",
+              2450
+            ],
+            [
+              107,
+              "watermelon",
+              2150
+            ],
+            [
+              108,
+              "mango",
+              2900
+            ],
+            [
+              109,
+              "strawberry",
+              3100
+            ],
+            [
+              110,
+              "melon",
+              3150
+            ],
+            [
+              111,
+              "orange",
+              2900
+            ],
+            [
+              112,
+              "pineapple",
+              2900
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "FLAVOR"
+        ],
+        "rows": [
+          [
+            "chocolate"
+          ],
+          [
+            "melon"
+          ],
+          [
+            "white_chocolate"
+          ],
+          [
+            "strawberry"
+          ],
+          [
+            "mango"
+          ],
+          [
+            "orange"
+          ],
+          [
+            "pineapple"
+          ],
+          [
+            "vanilla"
+          ],
+          [
+            "caramel"
+          ],
+          [
+            "peach"
+          ],
+          [
+            "watermelon"
+          ],
+          [
+            "mint_chocolate"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": 12919,
+  "title": "서울에서 김서방 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12919?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "seoul"
+  ],
+  "starter": "def solution(seoul):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "Jane",
+          "Kim"
+        ]
+      ],
+      "expected": "김서방은 1에 있다"
+    }
+  ]
+}

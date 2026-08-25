@@ -1,0 +1,75 @@
+{
+  "id": 250125,
+  "title": "[PCCE 기출문제] 9번 / 이웃한 칸",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250125?language=python3",
+  "level": 1,
+  "part": "PCCE 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "board",
+    "h",
+    "w"
+  ],
+  "starter": "def solution(board, h, w):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            "blue",
+            "red",
+            "orange",
+            "red"
+          ],
+          [
+            "red",
+            "red",
+            "blue",
+            "orange"
+          ],
+          [
+            "blue",
+            "orange",
+            "red",
+            "red"
+          ],
+          [
+            "orange",
+            "orange",
+            "red",
+            "blue"
+          ]
+        ],
+        1,
+        1
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          [
+            "yellow",
+            "green",
+            "blue"
+          ],
+          [
+            "blue",
+            "green",
+            "yellow"
+          ],
+          [
+            "yellow",
+            "blue",
+            "blue"
+          ]
+        ],
+        0,
+        1
+      ],
+      "expected": 1
+    }
+  ]
+}

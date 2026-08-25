@@ -1,0 +1,65 @@
+{
+  "id": 42576,
+  "title": "완주하지 못한 선수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42576?language=python3",
+  "level": 1,
+  "part": "해시",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "participant",
+    "completion"
+  ],
+  "starter": "def solution(participant, completion):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "leo",
+          "kiki",
+          "eden"
+        ],
+        [
+          "eden",
+          "kiki"
+        ]
+      ],
+      "expected": "leo"
+    },
+    {
+      "args": [
+        [
+          "marina",
+          "josipa",
+          "nikola",
+          "vinko",
+          "filipa"
+        ],
+        [
+          "josipa",
+          "filipa",
+          "marina",
+          "nikola"
+        ]
+      ],
+      "expected": "vinko"
+    },
+    {
+      "args": [
+        [
+          "mislav",
+          "stanko",
+          "mislav",
+          "ana"
+        ],
+        [
+          "stanko",
+          "ana",
+          "mislav"
+        ]
+      ],
+      "expected": "mislav"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": 159994,
+  "title": "카드 뭉치",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/159994?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "cards1",
+    "cards2",
+    "goal"
+  ],
+  "starter": "def solution(cards1, cards2, goal):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "i",
+          "drink",
+          "water"
+        ],
+        [
+          "want",
+          "to"
+        ],
+        [
+          "i",
+          "want",
+          "to",
+          "drink",
+          "water"
+        ]
+      ],
+      "expected": "Yes"
+    },
+    {
+      "args": [
+        [
+          "i",
+          "water",
+          "drink"
+        ],
+        [
+          "want",
+          "to"
+        ],
+        [
+          "i",
+          "want",
+          "to",
+          "drink",
+          "water"
+        ]
+      ],
+      "expected": "No"
+    }
+  ]
+}

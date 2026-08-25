@@ -1,0 +1,42 @@
+{
+  "id": 142086,
+  "title": "가장 가까운 같은 글자",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/142086?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "banana"
+      ],
+      "expected": [
+        -1,
+        -1,
+        -1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "args": [
+        "foobar"
+      ],
+      "expected": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    }
+  ]
+}

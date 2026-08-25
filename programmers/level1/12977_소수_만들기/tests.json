@@ -1,0 +1,39 @@
+{
+  "id": 12977,
+  "title": "소수 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12977?language=python3",
+  "level": 1,
+  "part": "Summer/Winter Coding(~2018)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "nums"
+  ],
+  "starter": "def solution(nums):\n    answer = -1\n\n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          7,
+          6,
+          4
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

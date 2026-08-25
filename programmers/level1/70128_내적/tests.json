@@ -1,0 +1,49 @@
+{
+  "id": 70128,
+  "title": "내적",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/70128?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌1",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "a",
+    "b"
+  ],
+  "starter": "def solution(a, b):\n    answer = 1234567890\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          -3,
+          -1,
+          0,
+          2
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "expected": -2
+    }
+  ]
+}

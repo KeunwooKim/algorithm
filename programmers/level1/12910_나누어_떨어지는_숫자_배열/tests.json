@@ -1,0 +1,62 @@
+{
+  "id": 12910,
+  "title": "나누어 떨어지는 숫자 배열",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12910?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "arr",
+    "divisor"
+  ],
+  "starter": "def solution(arr, divisor):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          5,
+          9,
+          7,
+          10
+        ],
+        5
+      ],
+      "expected": [
+        5,
+        10
+      ]
+    },
+    {
+      "args": [
+        [
+          2,
+          36,
+          1,
+          3
+        ],
+        1
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        36
+      ]
+    },
+    {
+      "args": [
+        [
+          3,
+          2,
+          6
+        ],
+        10
+      ],
+      "expected": [
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 12912,
+  "title": "두 정수 사이의 합",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12912?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "a",
+    "b"
+  ],
+  "starter": "def solution(a, b):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        5
+      ],
+      "expected": 12
+    },
+    {
+      "args": [
+        3,
+        3
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        5,
+        3
+      ],
+      "expected": 12
+    }
+  ]
+}
