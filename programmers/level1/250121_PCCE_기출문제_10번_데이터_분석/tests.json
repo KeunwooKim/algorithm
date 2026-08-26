@@ -1,0 +1,60 @@
+{
+  "id": 250121,
+  "title": "[PCCE 기출문제] 10번 / 데이터 분석",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250121?language=python3",
+  "level": 1,
+  "part": "PCCE 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "data",
+    "ext",
+    "val_ext",
+    "sort_by"
+  ],
+  "starter": "def solution(data, ext, val_ext, sort_by):\n    answer = [[]]\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            1,
+            20300104,
+            100,
+            80
+          ],
+          [
+            2,
+            20300804,
+            847,
+            37
+          ],
+          [
+            3,
+            20300401,
+            10,
+            8
+          ]
+        ],
+        "date",
+        20300501,
+        "remain"
+      ],
+      "expected": [
+        [
+          3,
+          20300401,
+          10,
+          8
+        ],
+        [
+          1,
+          20300104,
+          100,
+          80
+        ]
+      ]
+    }
+  ]
+}

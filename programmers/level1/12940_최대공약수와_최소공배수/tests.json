@@ -1,0 +1,37 @@
+{
+  "id": 12940,
+  "title": "최대공약수와 최소공배수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12940?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "m"
+  ],
+  "starter": "def solution(n, m):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        12
+      ],
+      "expected": [
+        3,
+        12
+      ]
+    },
+    {
+      "args": [
+        2,
+        5
+      ],
+      "expected": [
+        1,
+        10
+      ]
+    }
+  ]
+}

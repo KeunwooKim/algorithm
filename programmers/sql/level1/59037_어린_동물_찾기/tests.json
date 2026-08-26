@@ -1,0 +1,117 @@
+{
+  "id": 59037,
+  "title": "어린 동물 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59037?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ANIMAL_INS",
+      "columns": [
+        {
+          "name": "ANIMAL_ID",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "ANIMAL_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "DATETIME",
+          "type": "DATETIME",
+          "nullable": false
+        },
+        {
+          "name": "INTAKE_CONDITION",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "NAME",
+          "type": "VARCHAR(N)",
+          "nullable": true
+        },
+        {
+          "name": "SEX_UPON_INTAKE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ANIMAL_INS": {
+          "columns": [
+            "ANIMAL_ID",
+            "ANIMAL_TYPE",
+            "DATETIME",
+            "INTAKE_CONDITION",
+            "NAME",
+            "SEX_UPON_INTAKE"
+          ],
+          "rows": [
+            [
+              "A365172",
+              "Dog",
+              "2014-08-26 12:53:00",
+              "Normal",
+              "Diablo",
+              "Neutered Male"
+            ],
+            [
+              "A367012",
+              "Dog",
+              "2015-09-16 09:06:00",
+              "Sick",
+              "Miller",
+              "Neutered Male"
+            ],
+            [
+              "A365302",
+              "Dog",
+              "2017-01-08 16:34:00",
+              "Aged",
+              "Minnie",
+              "Spayed Female"
+            ],
+            [
+              "A381217",
+              "Dog",
+              "2017-07-08 09:41:00",
+              "Sick",
+              "Cherokee",
+              "Neutered Male"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ANIMAL_ID",
+          "NAME"
+        ],
+        "rows": [
+          [
+            "A365172",
+            "Diablo"
+          ],
+          [
+            "A367012",
+            "Miller"
+          ],
+          [
+            "A381217",
+            "Cherokee"
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 17682,
+  "title": "[1차] 다트 게임",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17682?language=python3",
+  "level": 1,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "dartResult"
+  ],
+  "starter": "def solution(dartResult):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "1S2D*3T"
+      ],
+      "expected": 37
+    },
+    {
+      "args": [
+        "1D2S#10S"
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        "1D2S0T"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "1S*2T*3S"
+      ],
+      "expected": 23
+    },
+    {
+      "args": [
+        "1D#2S*3S"
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        "1T2D3D#"
+      ],
+      "expected": -4
+    },
+    {
+      "args": [
+        "1D2S3T*"
+      ],
+      "expected": 59
+    }
+  ]
+}

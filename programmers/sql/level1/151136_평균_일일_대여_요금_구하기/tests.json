@@ -1,0 +1,81 @@
+{
+  "id": 151136,
+  "title": "평균 일일 대여 요금 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/151136?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "CAR_RENTAL_COMPANY_CAR",
+      "columns": [
+        {
+          "name": "CAR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CAR_TYPE",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        },
+        {
+          "name": "DAILY_FEE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "OPTIONS",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "CAR_RENTAL_COMPANY_CAR": {
+          "columns": [
+            "CAR_ID",
+            "CAR_TYPE",
+            "DAILY_FEE",
+            "OPTIONS"
+          ],
+          "rows": [
+            [
+              1,
+              "세단",
+              16000,
+              "가죽시트,열선시트,후방카메라"
+            ],
+            [
+              2,
+              "SUV",
+              14000,
+              "스마트키,네비게이션,열선시트"
+            ],
+            [
+              3,
+              "SUV",
+              22000,
+              "주차감지센서,후방카메라,가죽시트"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "AVERAGE_FEE"
+        ],
+        "rows": [
+          [
+            18000
+          ]
+        ]
+      }
+    }
+  ]
+}

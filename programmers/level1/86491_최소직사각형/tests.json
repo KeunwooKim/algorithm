@@ -1,0 +1,93 @@
+{
+  "id": 86491,
+  "title": "최소직사각형",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/86491?language=python3",
+  "level": 1,
+  "part": "완전탐색",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "sizes"
+  ],
+  "starter": "def solution(sizes):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            60,
+            50
+          ],
+          [
+            30,
+            70
+          ],
+          [
+            60,
+            30
+          ],
+          [
+            80,
+            40
+          ]
+        ]
+      ],
+      "expected": 4000
+    },
+    {
+      "args": [
+        [
+          [
+            10,
+            7
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            5,
+            15
+          ]
+        ]
+      ],
+      "expected": 120
+    },
+    {
+      "args": [
+        [
+          [
+            14,
+            4
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            7,
+            11
+          ]
+        ]
+      ],
+      "expected": 133
+    }
+  ]
+}

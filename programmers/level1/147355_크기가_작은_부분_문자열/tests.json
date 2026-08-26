@@ -1,0 +1,38 @@
+{
+  "id": 147355,
+  "title": "크기가 작은 부분 문자열 ",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/147355?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "t",
+    "p"
+  ],
+  "starter": "def solution(t, p):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "3141592",
+        "271"
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        "500220839878",
+        "7"
+      ],
+      "expected": 8
+    },
+    {
+      "args": [
+        "10203",
+        "15"
+      ],
+      "expected": 3
+    }
+  ]
+}

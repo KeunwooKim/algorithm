@@ -1,0 +1,28 @@
+{
+  "id": 12918,
+  "title": "문자열 다루기 기본",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12918?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = True\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "a234"
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        "1234"
+      ],
+      "expected": true
+    }
+  ]
+}

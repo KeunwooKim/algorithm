@@ -1,0 +1,133 @@
+{
+  "id": 59035,
+  "title": "역순 정렬하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59035?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ANIMAL_INS",
+      "columns": [
+        {
+          "name": "ANIMAL_ID",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "ANIMAL_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "DATETIME",
+          "type": "DATETIME",
+          "nullable": false
+        },
+        {
+          "name": "INTAKE_CONDITION",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "NAME",
+          "type": "VARCHAR(N)",
+          "nullable": true
+        },
+        {
+          "name": "SEX_UPON_INTAKE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ANIMAL_INS": {
+          "columns": [
+            "ANIMAL_ID",
+            "ANIMAL_TYPE",
+            "DATETIME",
+            "INTAKE_CONDITION",
+            "NAME",
+            "SEX_UPON_INTAKE"
+          ],
+          "rows": [
+            [
+              null,
+              null,
+              "2016-06-07 09:17:00",
+              null,
+              "Rocky",
+              null
+            ],
+            [
+              null,
+              null,
+              "2015-01-29 15:01:00",
+              null,
+              "Shelly",
+              null
+            ],
+            [
+              null,
+              null,
+              "2016-04-19 13:28:00",
+              null,
+              "Benji",
+              null
+            ],
+            [
+              null,
+              null,
+              "2016-01-03 16:25:00",
+              null,
+              "Jackie",
+              null
+            ],
+            [
+              null,
+              null,
+              "2016-03-13 11:17:00",
+              null,
+              "*Sam",
+              null
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "NAME",
+          "DATETIME"
+        ],
+        "rows": [
+          [
+            "Rocky",
+            "2016-06-07 09:17:00"
+          ],
+          [
+            "Shelly",
+            "2015-01-29 15:01:00"
+          ],
+          [
+            "Benji",
+            "2016-04-19 13:28:00"
+          ],
+          [
+            "Jackie",
+            "2016-01-03 16:25:00"
+          ],
+          [
+            "*Sam",
+            "2016-03-13 11:17:00"
+          ]
+        ]
+      }
+    }
+  ]
+}

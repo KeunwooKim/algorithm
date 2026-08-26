@@ -1,0 +1,61 @@
+{
+  "id": 92334,
+  "title": "신고 결과 받기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/92334?language=python3",
+  "level": 1,
+  "part": "2022 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "id_list",
+    "report",
+    "k"
+  ],
+  "starter": "def solution(id_list, report, k):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "muzi",
+          "frodo",
+          "apeach",
+          "neo"
+        ],
+        [
+          "muzi frodo",
+          "apeach frodo",
+          "frodo neo",
+          "muzi neo",
+          "apeach muzi"
+        ],
+        2
+      ],
+      "expected": [
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "args": [
+        [
+          "con",
+          "ryan"
+        ],
+        [
+          "ryan con",
+          "ryan con",
+          "ryan con",
+          "ryan con"
+        ],
+        3
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    }
+  ]
+}

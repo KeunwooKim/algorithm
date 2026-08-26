@@ -1,0 +1,34 @@
+{
+  "id": 132267,
+  "title": "콜라 문제",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/132267?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "a",
+    "b",
+    "n"
+  ],
+  "starter": "def solution(a, b, n):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        1,
+        20
+      ],
+      "expected": 19
+    },
+    {
+      "args": [
+        3,
+        1,
+        20
+      ],
+      "expected": 9
+    }
+  ]
+}

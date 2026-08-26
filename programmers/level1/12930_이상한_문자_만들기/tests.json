@@ -1,0 +1,22 @@
+{
+  "id": 12930,
+  "title": "이상한 문자 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12930?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "try hello world"
+      ],
+      "expected": "TrY HeLlO WoRlD"
+    }
+  ]
+}

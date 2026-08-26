@@ -1,0 +1,47 @@
+{
+  "id": 12915,
+  "title": "문자열 내 마음대로 정렬하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12915?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "strings",
+    "n"
+  ],
+  "starter": "def solution(strings, n):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "sun",
+          "bed",
+          "car"
+        ],
+        1
+      ],
+      "expected": [
+        "car",
+        "bed",
+        "sun"
+      ]
+    },
+    {
+      "args": [
+        [
+          "abce",
+          "abcd",
+          "cdx"
+        ],
+        2
+      ],
+      "expected": [
+        "abcd",
+        "abce",
+        "cdx"
+      ]
+    }
+  ]
+}

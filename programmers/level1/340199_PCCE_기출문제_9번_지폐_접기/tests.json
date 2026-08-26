@@ -1,0 +1,43 @@
+{
+  "id": 340199,
+  "title": "[PCCE 기출문제] 9번 / 지폐 접기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340199?language=python3",
+  "level": 1,
+  "part": "PCCE 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "wallet",
+    "bill"
+  ],
+  "starter": "def solution(wallet, bill):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          30,
+          15
+        ],
+        [
+          26,
+          17
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          50,
+          50
+        ],
+        [
+          100,
+          241
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": 82612,
+  "title": "부족한 금액 계산하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/82612?language=python3",
+  "level": 1,
+  "part": "위클리 챌린지",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "price",
+    "money",
+    "count"
+  ],
+  "starter": "def solution(price, money, count):\n    answer = -1\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        20,
+        4
+      ],
+      "expected": 10
+    }
+  ]
+}

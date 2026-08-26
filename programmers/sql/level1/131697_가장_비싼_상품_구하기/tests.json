@@ -1,0 +1,72 @@
+{
+  "id": 131697,
+  "title": "가장 비싼 상품 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131697?language=mysql",
+  "level": 1,
+  "part": "SUM, MAX, MIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "PRODUCT",
+      "columns": [
+        {
+          "name": "PRODUCT_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_CODE",
+          "type": "VARCHAR(8)",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "PRODUCT": {
+          "columns": [
+            "PRODUCT_ID",
+            "PRODUCT_CODE",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              1,
+              "A1000001",
+              10000
+            ],
+            [
+              2,
+              "A2000005",
+              9000
+            ],
+            [
+              3,
+              "C1000006",
+              22000
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "MAX_PRICE"
+        ],
+        "rows": [
+          [
+            22000
+          ]
+        ]
+      }
+    }
+  ]
+}

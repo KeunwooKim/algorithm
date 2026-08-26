@@ -1,0 +1,28 @@
+{
+  "id": 87389,
+  "title": "나머지가 1이 되는 수 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/87389?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌3",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n"
+  ],
+  "starter": "def solution(n):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": 11
+    }
+  ]
+}

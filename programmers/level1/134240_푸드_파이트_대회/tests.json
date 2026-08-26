@@ -1,0 +1,38 @@
+{
+  "id": 134240,
+  "title": "푸드 파이트 대회",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/134240?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "food"
+  ],
+  "starter": "def solution(food):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "expected": "1223330333221"
+    },
+    {
+      "args": [
+        [
+          1,
+          7,
+          1,
+          2
+        ]
+      ],
+      "expected": "111303111"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": 172928,
+  "title": "공원 산책",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/172928?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "park",
+    "routes"
+  ],
+  "starter": "def solution(park, routes):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "SOO",
+          "OOO",
+          "OOO"
+        ],
+        [
+          "E 2",
+          "S 2",
+          "W 1"
+        ]
+      ],
+      "expected": [
+        2,
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          "SOO",
+          "OXX",
+          "OOO"
+        ],
+        [
+          "E 2",
+          "S 2",
+          "W 1"
+        ]
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          "OSO",
+          "OOO",
+          "OXO",
+          "OOO"
+        ],
+        [
+          "E 2",
+          "S 3",
+          "W 1"
+        ]
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    }
+  ]
+}

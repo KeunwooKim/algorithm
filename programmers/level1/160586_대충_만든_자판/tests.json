@@ -1,0 +1,62 @@
+{
+  "id": 160586,
+  "title": "대충 만든 자판",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/160586?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "keymap",
+    "targets"
+  ],
+  "starter": "def solution(keymap, targets):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "ABACD",
+          "BCEFD"
+        ],
+        [
+          "ABCD",
+          "AABB"
+        ]
+      ],
+      "expected": [
+        9,
+        4
+      ]
+    },
+    {
+      "args": [
+        [
+          "AA"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "expected": [
+        -1
+      ]
+    },
+    {
+      "args": [
+        [
+          "AGZ",
+          "BSSS"
+        ],
+        [
+          "ASA",
+          "BGZ"
+        ]
+      ],
+      "expected": [
+        4,
+        6
+      ]
+    }
+  ]
+}

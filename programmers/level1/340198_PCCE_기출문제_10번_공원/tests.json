@@ -1,0 +1,89 @@
+{
+  "id": 340198,
+  "title": "[PCCE 기출문제] 10번 / 공원",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340198?language=python3",
+  "level": 1,
+  "part": "PCCE 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "mats",
+    "park"
+  ],
+  "starter": "def solution(mats, park):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          [
+            "A",
+            "A",
+            "-1",
+            "B",
+            "B",
+            "B",
+            "B",
+            "-1"
+          ],
+          [
+            "A",
+            "A",
+            "-1",
+            "B",
+            "B",
+            "B",
+            "B",
+            "-1"
+          ],
+          [
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "-1"
+          ],
+          [
+            "D",
+            "D",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "E",
+            "-1"
+          ],
+          [
+            "D",
+            "D",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "F"
+          ],
+          [
+            "D",
+            "D",
+            "-1",
+            "-1",
+            "-1",
+            "-1",
+            "E",
+            "-1"
+          ]
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

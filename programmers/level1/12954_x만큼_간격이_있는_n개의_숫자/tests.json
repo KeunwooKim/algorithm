@@ -1,0 +1,51 @@
+{
+  "id": 12954,
+  "title": "x만큼 간격이 있는 n개의 숫자",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12954?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "x",
+    "n"
+  ],
+  "starter": "def solution(x, n):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        5
+      ],
+      "expected": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    {
+      "args": [
+        4,
+        3
+      ],
+      "expected": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "args": [
+        -4,
+        2
+      ],
+      "expected": [
+        -4,
+        -8
+      ]
+    }
+  ]
+}

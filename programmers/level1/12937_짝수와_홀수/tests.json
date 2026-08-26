@@ -1,0 +1,28 @@
+{
+  "id": 12937,
+  "title": "짝수와 홀수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12937?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "num"
+  ],
+  "starter": "def solution(num):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3
+      ],
+      "expected": "Odd"
+    },
+    {
+      "args": [
+        4
+      ],
+      "expected": "Even"
+    }
+  ]
+}

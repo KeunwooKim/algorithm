@@ -1,0 +1,191 @@
+{
+  "id": 133025,
+  "title": "과일로 만든 아이스크림 고르기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/133025?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "FIRST_HALF",
+      "columns": [
+        {
+          "name": "SHIPMENT_ID",
+          "type": "INT(N)",
+          "nullable": false
+        },
+        {
+          "name": "FLAVOR",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "TOTAL_ORDER",
+          "type": "INT(N)",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "ICECREAM_INFO",
+      "columns": [
+        {
+          "name": "FLAVOR",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "INGREDIENT_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FIRST_HALF": {
+          "columns": [
+            "SHIPMENT_ID",
+            "FLAVOR",
+            "TOTAL_ORDER"
+          ],
+          "rows": [
+            [
+              101,
+              "chocolate",
+              3200
+            ],
+            [
+              102,
+              "vanilla",
+              2800
+            ],
+            [
+              103,
+              "mint_chocolate",
+              1700
+            ],
+            [
+              104,
+              "caramel",
+              2600
+            ],
+            [
+              105,
+              "white_chocolate",
+              3100
+            ],
+            [
+              106,
+              "peach",
+              2450
+            ],
+            [
+              107,
+              "watermelon",
+              2150
+            ],
+            [
+              108,
+              "mango",
+              2900
+            ],
+            [
+              109,
+              "strawberry",
+              3100
+            ],
+            [
+              110,
+              "melon",
+              3150
+            ],
+            [
+              111,
+              "orange",
+              2900
+            ],
+            [
+              112,
+              "pineapple",
+              2900
+            ]
+          ]
+        },
+        "ICECREAM_INFO": {
+          "columns": [
+            "FLAVOR",
+            "INGREDIENT_TYPE"
+          ],
+          "rows": [
+            [
+              "chocolate",
+              "sugar_based"
+            ],
+            [
+              "vanilla",
+              "sugar_based"
+            ],
+            [
+              "mint_chocolate",
+              "sugar_based"
+            ],
+            [
+              "caramel",
+              "sugar_based"
+            ],
+            [
+              "white_chocolate",
+              "sugar_based"
+            ],
+            [
+              "peach",
+              "fruit_based"
+            ],
+            [
+              "watermelon",
+              "fruit_based"
+            ],
+            [
+              "mango",
+              "fruit_based"
+            ],
+            [
+              "strawberry",
+              "fruit_based"
+            ],
+            [
+              "melon",
+              "fruit_based"
+            ],
+            [
+              "orange",
+              "fruit_based"
+            ],
+            [
+              "pineapple",
+              "fruit_based"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "FLAVOR"
+        ],
+        "rows": [
+          [
+            "melon"
+          ],
+          [
+            "strawberry"
+          ]
+        ]
+      }
+    }
+  ]
+}

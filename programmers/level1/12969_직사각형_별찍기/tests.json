@@ -1,0 +1,18 @@
+{
+  "id": 12969,
+  "title": "직사각형 별찍기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12969?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "stdio",
+  "params": [],
+  "starter": "a, b = map(int, input().strip().split(' '))\nprint(a + b)",
+  "cases": [
+    {
+      "stdin": "5 3\n",
+      "stdout": "*****\n*****\n*****\n"
+    }
+  ]
+}

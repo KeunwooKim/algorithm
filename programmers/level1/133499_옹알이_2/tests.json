@@ -1,0 +1,39 @@
+{
+  "id": 133499,
+  "title": "옹알이 (2)",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/133499?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "babbling"
+  ],
+  "starter": "def solution(babbling):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "aya",
+          "yee",
+          "u",
+          "maa"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          "ayaye",
+          "uuu",
+          "yeye",
+          "yemawoo",
+          "ayaayaa"
+        ]
+      ],
+      "expected": 2
+    }
+  ]
+}

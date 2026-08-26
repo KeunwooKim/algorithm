@@ -1,0 +1,59 @@
+{
+  "id": 340213,
+  "title": "[PCCP 기출문제] 1번 / 동영상 재생기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340213?language=python3",
+  "level": 1,
+  "part": "PCCP 기출문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "video_len",
+    "pos",
+    "op_start",
+    "op_end",
+    "commands"
+  ],
+  "starter": "def solution(video_len, pos, op_start, op_end, commands):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "34:33",
+        "13:00",
+        "00:55",
+        "02:55",
+        [
+          "next",
+          "prev"
+        ]
+      ],
+      "expected": "13:00"
+    },
+    {
+      "args": [
+        "10:55",
+        "00:05",
+        "00:15",
+        "06:55",
+        [
+          "prev",
+          "next",
+          "next"
+        ]
+      ],
+      "expected": "06:55"
+    },
+    {
+      "args": [
+        "07:22",
+        "04:05",
+        "00:15",
+        "04:07",
+        [
+          "next"
+        ]
+      ],
+      "expected": "04:17"
+    }
+  ]
+}

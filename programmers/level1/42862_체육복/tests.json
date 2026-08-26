@@ -1,0 +1,58 @@
+{
+  "id": 42862,
+  "title": "체육복",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42862?language=python3",
+  "level": 1,
+  "part": "탐욕법(Greedy)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "lost",
+    "reserve"
+  ],
+  "starter": "def solution(n, lost, reserve):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        5,
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        5,
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        3,
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "expected": 2
+    }
+  ]
+}

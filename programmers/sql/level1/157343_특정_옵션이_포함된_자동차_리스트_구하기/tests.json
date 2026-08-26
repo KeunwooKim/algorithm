@@ -1,0 +1,87 @@
+{
+  "id": 157343,
+  "title": "특정 옵션이 포함된 자동차 리스트 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/157343?language=mysql",
+  "level": 1,
+  "part": "String, Date",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "CAR_RENTAL_COMPANY_CAR",
+      "columns": [
+        {
+          "name": "CAR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CAR_TYPE",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        },
+        {
+          "name": "DAILY_FEE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "OPTIONS",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "CAR_RENTAL_COMPANY_CAR": {
+          "columns": [
+            "CAR_ID",
+            "CAR_TYPE",
+            "DAILY_FEE",
+            "OPTIONS"
+          ],
+          "rows": [
+            [
+              3,
+              "SUV",
+              22000,
+              "주차감지센서,후방카메라,네비게이션"
+            ],
+            [
+              2,
+              "SUV",
+              14000,
+              "스마트키,네비게이션,열선시트"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "CAR_ID",
+          "CAR_TYPE",
+          "DAILY_FEE",
+          "OPTIONS"
+        ],
+        "rows": [
+          [
+            3,
+            "SUV",
+            22000,
+            "주차감지센서,후방카메라,네비게이션"
+          ],
+          [
+            2,
+            "SUV",
+            14000,
+            "스마트키,네비게이션,열선시트"
+          ]
+        ]
+      }
+    }
+  ]
+}

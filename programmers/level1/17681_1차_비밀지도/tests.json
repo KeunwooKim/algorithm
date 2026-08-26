@@ -1,0 +1,73 @@
+{
+  "id": 17681,
+  "title": "[1차] 비밀지도",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17681?language=python3",
+  "level": 1,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "arr1",
+    "arr2"
+  ],
+  "starter": "def solution(n, arr1, arr2):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        5,
+        [
+          9,
+          20,
+          28,
+          18,
+          11
+        ],
+        [
+          30,
+          1,
+          21,
+          17,
+          28
+        ]
+      ],
+      "expected": [
+        "#####",
+        "# # #",
+        "### #",
+        "#  ##",
+        "#####"
+      ]
+    },
+    {
+      "args": [
+        6,
+        [
+          46,
+          33,
+          33,
+          22,
+          31,
+          50
+        ],
+        [
+          27,
+          56,
+          19,
+          14,
+          14,
+          10
+        ]
+      ],
+      "expected": [
+        "######",
+        "###  #",
+        "##  ##",
+        " #### ",
+        " #####",
+        "### # "
+      ]
+    }
+  ]
+}

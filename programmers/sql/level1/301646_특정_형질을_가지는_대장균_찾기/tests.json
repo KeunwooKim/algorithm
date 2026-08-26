@@ -1,0 +1,97 @@
+{
+  "id": 301646,
+  "title": "특정 형질을 가지는 대장균 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/301646?language=mysql",
+  "level": 1,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "ECOLI_DATA",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PARENT_ID",
+          "type": "INTEGER",
+          "nullable": true
+        },
+        {
+          "name": "SIZE_OF_COLONY",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "DIFFERENTIATION_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "GENOTYPE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ECOLI_DATA": {
+          "columns": [
+            "ID",
+            "PARENT_ID",
+            "SIZE_OF_COLONY",
+            "DIFFERENTIATION_DATE",
+            "GENOTYPE"
+          ],
+          "rows": [
+            [
+              1,
+              null,
+              10,
+              "2019/01/01",
+              8
+            ],
+            [
+              2,
+              null,
+              2,
+              "2019/01/01",
+              15
+            ],
+            [
+              3,
+              2,
+              100,
+              "2020/01/01",
+              1
+            ],
+            [
+              4,
+              2,
+              16,
+              "2020/01/01",
+              13
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "COUNT"
+        ],
+        "rows": [
+          [
+            2
+          ]
+        ]
+      }
+    }
+  ]
+}

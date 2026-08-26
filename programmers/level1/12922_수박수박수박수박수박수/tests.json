@@ -1,0 +1,28 @@
+{
+  "id": 12922,
+  "title": "수박수박수박수박수박수?",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12922?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n"
+  ],
+  "starter": "def solution(n):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3
+      ],
+      "expected": "수박수"
+    },
+    {
+      "args": [
+        4
+      ],
+      "expected": "수박수박"
+    }
+  ]
+}

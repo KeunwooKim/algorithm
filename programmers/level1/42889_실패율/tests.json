@@ -1,0 +1,57 @@
+{
+  "id": 42889,
+  "title": "실패율",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42889?language=python3",
+  "level": 1,
+  "part": "2019 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "N",
+    "stages"
+  ],
+  "starter": "def solution(N, stages):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        5,
+        [
+          2,
+          1,
+          2,
+          6,
+          2,
+          4,
+          3,
+          3
+        ]
+      ],
+      "expected": [
+        3,
+        4,
+        2,
+        1,
+        5
+      ]
+    },
+    {
+      "args": [
+        4,
+        [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "expected": [
+        4,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

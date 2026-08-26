@@ -1,0 +1,41 @@
+{
+  "id": 12935,
+  "title": "제일 작은 수 제거하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12935?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "arr"
+  ],
+  "starter": "def solution(arr):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "args": [
+        [
+          10
+        ]
+      ],
+      "expected": [
+        -1
+      ]
+    }
+  ]
+}

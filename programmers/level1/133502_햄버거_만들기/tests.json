@@ -1,0 +1,48 @@
+{
+  "id": 133502,
+  "title": "햄버거 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/133502?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "ingredient"
+  ],
+  "starter": "def solution(ingredient):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          2,
+          1,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          1,
+          3,
+          2,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2
+        ]
+      ],
+      "expected": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 12947,
+  "title": "하샤드 수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12947?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "x"
+  ],
+  "starter": "def solution(x):\n    answer = True\n    return answer",
+  "cases": [
+    {
+      "args": [
+        10
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        11
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        13
+      ],
+      "expected": false
+    }
+  ]
+}

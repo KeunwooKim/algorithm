@@ -1,0 +1,40 @@
+{
+  "id": 81301,
+  "title": "숫자 문자열과 영단어",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/81301?language=python3",
+  "level": 1,
+  "part": "2021 카카오 채용연계형 인턴십",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "one4seveneight"
+      ],
+      "expected": 1478
+    },
+    {
+      "args": [
+        "23four5six7"
+      ],
+      "expected": 234567
+    },
+    {
+      "args": [
+        "2three45sixseven"
+      ],
+      "expected": 234567
+    },
+    {
+      "args": [
+        "123"
+      ],
+      "expected": 123
+    }
+  ]
+}

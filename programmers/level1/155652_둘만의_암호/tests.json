@@ -1,0 +1,26 @@
+{
+  "id": 155652,
+  "title": "둘만의 암호",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/155652?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s",
+    "skip",
+    "index"
+  ],
+  "starter": "def solution(s, skip, index):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "aukks",
+        "wbqd",
+        5
+      ],
+      "expected": "happy"
+    }
+  ]
+}

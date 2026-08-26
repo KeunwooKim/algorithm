@@ -1,0 +1,22 @@
+{
+  "id": 12917,
+  "title": "문자열 내림차순으로 배치하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12917?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "Zbcdefg"
+      ],
+      "expected": "gfedcbZ"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 12916,
+  "title": "문자열 내 p와 y의 개수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12916?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = True\n    \n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return True",
+  "cases": [
+    {
+      "args": [
+        "pPoooyY"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "Pyy"
+      ],
+      "expected": false
+    }
+  ]
+}

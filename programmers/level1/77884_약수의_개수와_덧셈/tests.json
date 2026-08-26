@@ -1,0 +1,31 @@
+{
+  "id": 77884,
+  "title": "약수의 개수와 덧셈",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/77884?language=python3",
+  "level": 1,
+  "part": "월간 코드 챌린지 시즌2",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "left",
+    "right"
+  ],
+  "starter": "def solution(left, right):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        13,
+        17
+      ],
+      "expected": 43
+    },
+    {
+      "args": [
+        24,
+        27
+      ],
+      "expected": 52
+    }
+  ]
+}

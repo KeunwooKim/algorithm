@@ -1,0 +1,28 @@
+{
+  "id": 12931,
+  "title": "자릿수 더하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12931?language=python3",
+  "level": 1,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n"
+  ],
+  "starter": "def solution(n):\n    answer = 0\n\n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        123
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        987
+      ],
+      "expected": 24
+    }
+  ]
+}
