@@ -1,3 +1,6 @@
+import math
+
+
 def solution(n, m):
-    answer = []
-    return answer
+    g = math.gcd(n, m)
+    return [g, n * m // g]
