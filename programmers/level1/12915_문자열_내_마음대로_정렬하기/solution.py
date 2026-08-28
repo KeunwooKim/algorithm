@@ -1,3 +1,2 @@
 def solution(strings, n):
-    answer = []
-    return answer
+    return sorted(strings, key=lambda s: (s[n], s))
