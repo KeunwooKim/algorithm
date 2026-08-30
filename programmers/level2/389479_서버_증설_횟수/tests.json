@@ -1,0 +1,117 @@
+{
+  "id": 389479,
+  "title": "서버 증설 횟수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/389479?language=python3",
+  "level": 2,
+  "part": "2025 프로그래머스 코드챌린지 2차 예선",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "players",
+    "m",
+    "k"
+  ],
+  "starter": "def solution(players, m, k):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          0,
+          2,
+          3,
+          3,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          4,
+          2,
+          0,
+          6,
+          0,
+          4,
+          2,
+          13,
+          3,
+          5,
+          10,
+          0,
+          1,
+          5
+        ],
+        3,
+        5
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          12,
+          0,
+          15,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          11,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        5,
+        1
+      ],
+      "expected": 11
+    },
+    {
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          5,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        1,
+        1
+      ],
+      "expected": 12
+    }
+  ]
+}

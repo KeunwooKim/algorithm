@@ -1,0 +1,144 @@
+{
+  "id": 293257,
+  "title": "물고기 종류 별 잡은 수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/293257?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "FISH_INFO",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "FISH_TYPE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "LENGTH",
+          "type": "FLOAT",
+          "nullable": true
+        },
+        {
+          "name": "TIME",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "FISH_NAME_INFO",
+      "columns": [
+        {
+          "name": "FISH_TYPE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "FISH_NAME",
+          "type": "VARCHAR",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FISH_INFO": {
+          "columns": [
+            "ID",
+            "FISH_TYPE",
+            "LENGTH",
+            "TIME"
+          ],
+          "rows": [
+            [
+              0,
+              0,
+              13.37,
+              "2021/12/04"
+            ],
+            [
+              1,
+              0,
+              50,
+              "2020/03/07"
+            ],
+            [
+              2,
+              0,
+              40,
+              "2020/03/07"
+            ],
+            [
+              3,
+              1,
+              43.33,
+              "2022/03/09"
+            ],
+            [
+              4,
+              1,
+              null,
+              "2022/04/08"
+            ],
+            [
+              5,
+              2,
+              32,
+              "2020/04/28"
+            ]
+          ]
+        },
+        "FISH_NAME_INFO": {
+          "columns": [
+            "FISH_TYPE",
+            "FISH_NAME"
+          ],
+          "rows": [
+            [
+              0,
+              "BASS"
+            ],
+            [
+              1,
+              "SNAPPER"
+            ],
+            [
+              2,
+              "ANCHOVY"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "FISH_COUNT",
+          "FISH_NAME"
+        ],
+        "rows": [
+          [
+            3,
+            "BASS"
+          ],
+          [
+            2,
+            "SNAPPER"
+          ],
+          [
+            1,
+            "ANCHOVY"
+          ]
+        ]
+      }
+    }
+  ]
+}

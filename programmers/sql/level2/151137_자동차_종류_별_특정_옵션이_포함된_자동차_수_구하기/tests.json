@@ -1,0 +1,103 @@
+{
+  "id": 151137,
+  "title": "자동차 종류 별 특정 옵션이 포함된 자동차 수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/151137?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "CAR_RENTAL_COMPANY_CAR",
+      "columns": [
+        {
+          "name": "CAR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CAR_TYPE",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        },
+        {
+          "name": "DAILY_FEE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "OPTIONS",
+          "type": "VARCHAR(255)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "CAR_RENTAL_COMPANY_CAR": {
+          "columns": [
+            "CAR_ID",
+            "CAR_TYPE",
+            "DAILY_FEE",
+            "OPTIONS"
+          ],
+          "rows": [
+            [
+              1,
+              "세단",
+              16000,
+              "가죽시트,열선시트,후방카메라"
+            ],
+            [
+              2,
+              "SUV",
+              14000,
+              "스마트키,네비게이션,열선시트"
+            ],
+            [
+              3,
+              "SUV",
+              22000,
+              "주차감지센서,후방카메라"
+            ],
+            [
+              4,
+              "트럭",
+              35000,
+              "주차감지센서,네비게이션,열선시트"
+            ],
+            [
+              5,
+              "SUV",
+              16000,
+              "가죽시트,네비게이션,열선시트,후방카메라,주차감지센서"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "CAR_TYPE",
+          "CARS"
+        ],
+        "rows": [
+          [
+            "SUV",
+            2
+          ],
+          [
+            "세단",
+            1
+          ],
+          [
+            "트럭",
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

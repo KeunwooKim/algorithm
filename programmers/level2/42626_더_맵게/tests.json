@@ -1,0 +1,31 @@
+{
+  "id": 42626,
+  "title": "더 맵게",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42626?language=python3",
+  "level": 2,
+  "part": "힙(Heap)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "scoville",
+    "K"
+  ],
+  "starter": "def solution(scoville, K):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          9,
+          10,
+          12
+        ],
+        7
+      ],
+      "expected": 2
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 12941,
+  "title": "최솟값 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12941?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "A",
+    "B"
+  ],
+  "starter": "def solution(A,B):\n    answer = 0\n\n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ],
+      "expected": 29
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expected": 10
+    }
+  ]
+}

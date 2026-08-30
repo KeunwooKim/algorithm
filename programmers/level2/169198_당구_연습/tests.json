@@ -1,0 +1,47 @@
+{
+  "id": 169198,
+  "title": "당구 연습",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/169198?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "m",
+    "n",
+    "startX",
+    "startY",
+    "balls"
+  ],
+  "starter": "def solution(m, n, startX, startY, balls):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        10,
+        10,
+        3,
+        7,
+        [
+          [
+            7,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      ],
+      "expected": [
+        52,
+        37,
+        116
+      ]
+    }
+  ]
+}

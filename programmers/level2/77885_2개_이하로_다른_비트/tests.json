@@ -1,0 +1,28 @@
+{
+  "id": 77885,
+  "title": "2개 이하로 다른 비트",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/77885?language=python3",
+  "level": 2,
+  "part": "월간 코드 챌린지 시즌2",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "numbers"
+  ],
+  "starter": "def solution(numbers):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          2,
+          7
+        ]
+      ],
+      "expected": [
+        3,
+        11
+      ]
+    }
+  ]
+}

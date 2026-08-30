@@ -1,0 +1,128 @@
+{
+  "id": 131536,
+  "title": "재구매가 일어난 상품과 회원 리스트 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131536?language=mysql",
+  "level": 2,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ONLINE_SALE",
+      "columns": [
+        {
+          "name": "ONLINE_SALE_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "USER_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "SALES_AMOUNT",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "SALES_DATE",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ONLINE_SALE": {
+          "columns": [
+            "ONLINE_SALE_ID",
+            "USER_ID",
+            "PRODUCT_ID",
+            "SALES_AMOUNT",
+            "SALES_DATE"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              3,
+              2,
+              "2022-02-25"
+            ],
+            [
+              2,
+              1,
+              4,
+              1,
+              "2022-03-01"
+            ],
+            [
+              4,
+              2,
+              4,
+              2,
+              "2022-03-12"
+            ],
+            [
+              3,
+              1,
+              3,
+              3,
+              "2022-03-31"
+            ],
+            [
+              5,
+              3,
+              5,
+              1,
+              "2022-04-03"
+            ],
+            [
+              6,
+              2,
+              4,
+              1,
+              "2022-04-06"
+            ],
+            [
+              2,
+              1,
+              4,
+              2,
+              "2022-05-11"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "USER_ID",
+          "PRODUCT_ID"
+        ],
+        "rows": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    }
+  ]
+}

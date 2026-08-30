@@ -1,0 +1,170 @@
+{
+  "id": 298518,
+  "title": "특정 물고기를 잡은 총 수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/298518?language=mysql",
+  "level": 2,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "FISH_INFO",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "FISH_TYPE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "LENGTH",
+          "type": "FLOAT",
+          "nullable": true
+        },
+        {
+          "name": "TIME",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "FISH_NAME_INFO",
+      "columns": [
+        {
+          "name": "FISH_TYPE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "FISH_NAME",
+          "type": "VARCHAR",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FISH_INFO": {
+          "columns": [
+            "ID",
+            "FISH_TYPE",
+            "LENGTH",
+            "TIME"
+          ],
+          "rows": [
+            [
+              0,
+              0,
+              30,
+              "2021/12/04"
+            ],
+            [
+              1,
+              0,
+              50,
+              "2020/03/07"
+            ],
+            [
+              2,
+              0,
+              40,
+              "2020/03/07"
+            ],
+            [
+              3,
+              1,
+              20,
+              "2022/03/09"
+            ],
+            [
+              4,
+              1,
+              null,
+              "2022/04/08"
+            ],
+            [
+              5,
+              2,
+              13,
+              "2021/04/28"
+            ],
+            [
+              6,
+              0,
+              60,
+              "2021/07/27"
+            ],
+            [
+              7,
+              0,
+              55,
+              "2021/01/18"
+            ],
+            [
+              8,
+              2,
+              73,
+              "2020/01/28"
+            ],
+            [
+              9,
+              2,
+              73,
+              "2021/04/08"
+            ],
+            [
+              10,
+              2,
+              22,
+              "2020/06/28"
+            ],
+            [
+              11,
+              2,
+              17,
+              "2022/12/23"
+            ]
+          ]
+        },
+        "FISH_NAME_INFO": {
+          "columns": [
+            "FISH_TYPE",
+            "FISH_NAME"
+          ],
+          "rows": [
+            [
+              0,
+              "BASS"
+            ],
+            [
+              1,
+              "SNAPPER"
+            ],
+            [
+              2,
+              "ANCHOVY"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "FISH_COUNT"
+        ],
+        "rows": [
+          [
+            7
+          ]
+        ]
+      }
+    }
+  ]
+}

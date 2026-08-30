@@ -1,0 +1,46 @@
+{
+  "id": 17679,
+  "title": "[1차] 프렌즈4블록",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17679?language=python3",
+  "level": 2,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "m",
+    "n",
+    "board"
+  ],
+  "starter": "def solution(m, n, board):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        4,
+        5,
+        [
+          "CCBDE",
+          "AAADE",
+          "AAABF",
+          "CCBBF"
+        ]
+      ],
+      "expected": 14
+    },
+    {
+      "args": [
+        6,
+        6,
+        [
+          "TTTANT",
+          "RRFACC",
+          "RRRFCC",
+          "TRRRAA",
+          "TTMMMF",
+          "TMMTTJ"
+        ]
+      ],
+      "expected": 15
+    }
+  ]
+}

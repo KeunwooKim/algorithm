@@ -1,0 +1,45 @@
+{
+  "id": 468372,
+  "title": "리프 노드 수 최대화",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/468372?language=python3",
+  "level": 2,
+  "part": "2025 카카오 하반기 1차",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "dist_limit",
+    "split_limit"
+  ],
+  "starter": "def solution(dist_limit, split_limit):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        6
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        0,
+        10
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        3,
+        100
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        5,
+        16
+      ],
+      "expected": 9
+    }
+  ]
+}

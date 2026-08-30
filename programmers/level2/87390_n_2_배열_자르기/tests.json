@@ -1,0 +1,48 @@
+{
+  "id": 87390,
+  "title": "n^2 배열 자르기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/87390?language=python3",
+  "level": 2,
+  "part": "월간 코드 챌린지 시즌3",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "left",
+    "right"
+  ],
+  "starter": "def solution(n, left, right):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        2,
+        5
+      ],
+      "expected": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "args": [
+        4,
+        7,
+        14
+      ],
+      "expected": [
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

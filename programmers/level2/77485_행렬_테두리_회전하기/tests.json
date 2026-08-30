@@ -1,0 +1,17 @@
+{
+  "id": 77485,
+  "title": "행렬 테두리 회전하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/77485?language=python3",
+  "level": 2,
+  "part": "2021 Dev-Matching: 웹 백엔드 개발자(상반기)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "rows",
+    "columns",
+    "queries"
+  ],
+  "starter": "def solution(rows, columns, queries):\n    answer = []\n    return answer",
+  "cases": []
+}

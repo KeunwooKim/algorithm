@@ -1,0 +1,153 @@
+{
+  "id": 131533,
+  "title": "상품 별 오프라인 매출 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131533?language=mysql",
+  "level": 2,
+  "part": "JOIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "PRODUCT",
+      "columns": [
+        {
+          "name": "PRODUCT_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_CODE",
+          "type": "VARCHAR(8)",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "OFFLINE_SALE",
+      "columns": [
+        {
+          "name": "OFFLINE_SALE_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "SALES_AMOUNT",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "SALES_DATE",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "PRODUCT": {
+          "columns": [
+            "PRODUCT_ID",
+            "PRODUCT_CODE",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              1,
+              "A1000011",
+              15000
+            ],
+            [
+              2,
+              "A1000045",
+              8000
+            ],
+            [
+              3,
+              "C3000002",
+              42000
+            ]
+          ]
+        },
+        "OFFLINE_SALE": {
+          "columns": [
+            "OFFLINE_SALE_ID",
+            "PRODUCT_ID",
+            "SALES_AMOUNT",
+            "SALES_DATE"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              2,
+              "2022-02-21"
+            ],
+            [
+              2,
+              1,
+              2,
+              "2022-03-02"
+            ],
+            [
+              3,
+              3,
+              3,
+              "2022-05-01"
+            ],
+            [
+              4,
+              2,
+              1,
+              "2022-05-24"
+            ],
+            [
+              5,
+              1,
+              2,
+              "2022-07-14"
+            ],
+            [
+              6,
+              2,
+              1,
+              "2022-09-22"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "PRODUCT_CODE",
+          "SALES"
+        ],
+        "rows": [
+          [
+            "C3000002",
+            126000
+          ],
+          [
+            "A1000011",
+            90000
+          ],
+          [
+            "A1000045",
+            16000
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": 160585,
+  "title": "혼자서 하는 틱택토",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/160585?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "board"
+  ],
+  "starter": "def solution(board):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "O.X",
+          ".O.",
+          "..X"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          "OOO",
+          "...",
+          "XXX"
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          "...",
+          ".X.",
+          "..."
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          "...",
+          "...",
+          "..."
+        ]
+      ],
+      "expected": 1
+    }
+  ]
+}

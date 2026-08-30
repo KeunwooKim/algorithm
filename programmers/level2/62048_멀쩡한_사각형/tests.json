@@ -1,0 +1,24 @@
+{
+  "id": 62048,
+  "title": "멀쩡한 사각형",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/62048?language=python3",
+  "level": 2,
+  "part": "Summer/Winter Coding(2019)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "w",
+    "h"
+  ],
+  "starter": "def solution(w,h):\n    answer = 1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        8,
+        12
+      ],
+      "expected": 80
+    }
+  ]
+}

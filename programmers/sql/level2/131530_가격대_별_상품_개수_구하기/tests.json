@@ -1,0 +1,101 @@
+{
+  "id": 131530,
+  "title": "가격대 별 상품 개수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131530?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "PRODUCT",
+      "columns": [
+        {
+          "name": "PRODUCT_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_CODE",
+          "type": "VARCHAR(8)",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "PRODUCT": {
+          "columns": [
+            "PRODUCT_ID",
+            "PRODUCT_CODE",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              1,
+              "A1000011",
+              10000
+            ],
+            [
+              2,
+              "A1000045",
+              9000
+            ],
+            [
+              3,
+              "C3000002",
+              22000
+            ],
+            [
+              4,
+              "C3000006",
+              15000
+            ],
+            [
+              5,
+              "C3000010",
+              30000
+            ],
+            [
+              6,
+              "K1000023",
+              17000
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "PRICE_GROUP",
+          "PRODUCTS"
+        ],
+        "rows": [
+          [
+            0,
+            1
+          ],
+          [
+            10000,
+            3
+          ],
+          [
+            20000,
+            1
+          ],
+          [
+            30000,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

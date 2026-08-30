@@ -1,0 +1,40 @@
+{
+  "id": 131704,
+  "title": "택배상자",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131704?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "order"
+  ],
+  "starter": "def solution(order):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          4,
+          3,
+          1,
+          2,
+          5
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 5
+    }
+  ]
+}

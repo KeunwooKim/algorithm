@@ -1,0 +1,28 @@
+{
+  "id": 42839,
+  "title": "소수 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42839?language=python3",
+  "level": 2,
+  "part": "완전탐색",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "numbers"
+  ],
+  "starter": "def solution(numbers):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "17"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "011"
+      ],
+      "expected": 2
+    }
+  ]
+}

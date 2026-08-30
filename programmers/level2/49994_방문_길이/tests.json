@@ -1,0 +1,28 @@
+{
+  "id": 49994,
+  "title": "방문 길이",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/49994?language=python3",
+  "level": 2,
+  "part": "Summer/Winter Coding(~2018)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "dirs"
+  ],
+  "starter": "def solution(dirs):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "ULURRDLLU"
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        "LULLLLLLU"
+      ],
+      "expected": 7
+    }
+  ]
+}

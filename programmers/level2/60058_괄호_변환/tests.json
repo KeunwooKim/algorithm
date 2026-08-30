@@ -1,0 +1,34 @@
+{
+  "id": 60058,
+  "title": "괄호 변환",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/60058?language=python3",
+  "level": 2,
+  "part": "2020 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "p"
+  ],
+  "starter": "def solution(p):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "(()())()"
+      ],
+      "expected": "(()())()"
+    },
+    {
+      "args": [
+        ")("
+      ],
+      "expected": "()"
+    },
+    {
+      "args": [
+        "()))((()"
+      ],
+      "expected": "()(())()"
+    }
+  ]
+}

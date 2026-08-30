@@ -1,0 +1,52 @@
+{
+  "id": 86052,
+  "title": "빛의 경로 사이클",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/86052?language=python3",
+  "level": 2,
+  "part": "월간 코드 챌린지 시즌3",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "grid"
+  ],
+  "starter": "def solution(grid):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "SL",
+          "LR"
+        ]
+      ],
+      "expected": [
+        16
+      ]
+    },
+    {
+      "args": [
+        [
+          "S"
+        ]
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          "R",
+          "R"
+        ]
+      ],
+      "expected": [
+        4,
+        4
+      ]
+    }
+  ]
+}

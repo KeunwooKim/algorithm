@@ -1,0 +1,83 @@
+{
+  "id": 72411,
+  "title": "메뉴 리뉴얼",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/72411?language=python3",
+  "level": 2,
+  "part": "2021 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "orders",
+    "course"
+  ],
+  "starter": "def solution(orders, course):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "ABCFG",
+          "AC",
+          "CDE",
+          "ACDE",
+          "BCFG",
+          "ACDEH"
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        "AC",
+        "ACDE",
+        "BCFG",
+        "CDE"
+      ]
+    },
+    {
+      "args": [
+        [
+          "ABCDE",
+          "AB",
+          "CD",
+          "ADE",
+          "XYZ",
+          "XYZ",
+          "ACD"
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "expected": [
+        "ACD",
+        "AD",
+        "ADE",
+        "CD",
+        "XYZ"
+      ]
+    },
+    {
+      "args": [
+        [
+          "XYZ",
+          "XWY",
+          "WXA"
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "expected": [
+        "WX",
+        "XY"
+      ]
+    }
+  ]
+}

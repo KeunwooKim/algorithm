@@ -1,0 +1,22 @@
+{
+  "id": 12902,
+  "title": "3 x n 타일링",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12902?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n"
+  ],
+  "starter": "def solution(n):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        4
+      ],
+      "expected": 11
+    }
+  ]
+}

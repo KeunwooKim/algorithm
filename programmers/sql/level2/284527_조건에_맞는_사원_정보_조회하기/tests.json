@@ -1,0 +1,293 @@
+{
+  "id": 284527,
+  "title": "조건에 맞는 사원 정보 조회하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/284527?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "HR_DEPARTMENT",
+      "columns": [
+        {
+          "name": "DEPT_ID",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "DEPT_NAME_KR",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "DEPT_NAME_EN",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "LOCATION",
+          "type": "VARCHAR",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "name": "HR_EMPLOYEES",
+      "columns": [
+        {
+          "name": "EMP_NO",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "EMP_NAME",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "DEPT_ID",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "POSITION",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "EMAIL",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "COMP_TEL",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "HIRE_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "SAL",
+          "type": "NUMBER",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "HR_GRADE",
+      "columns": [
+        {
+          "name": "EMP_NO",
+          "type": "VARCHAR",
+          "nullable": false
+        },
+        {
+          "name": "YEAR",
+          "type": "NUMBER",
+          "nullable": false
+        },
+        {
+          "name": "HALF_YEAR",
+          "type": "NUMBER",
+          "nullable": false
+        },
+        {
+          "name": "SCORE",
+          "type": "NUMBER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "HR_DEPARTMENT": {
+          "columns": [
+            "DEPT_ID",
+            "DEPT_NAME_KR",
+            "DEPT_NAME_EN",
+            "LOCATION"
+          ],
+          "rows": [
+            [
+              "D0001",
+              "법무팀",
+              "Law Dep",
+              "그렙타워 4층"
+            ],
+            [
+              "D0002",
+              "인사팀",
+              "Human resources",
+              "그렙타워 4층"
+            ],
+            [
+              "D0003",
+              "총무팀",
+              "General Affairs",
+              "그렙타워 4층"
+            ]
+          ]
+        },
+        "HR_EMPLOYEES": {
+          "columns": [
+            "EMP_NO",
+            "EMP_NAME",
+            "DEPT_ID",
+            "POSITION",
+            "EMAIL",
+            "COMP_TEL",
+            "HIRE_DATE",
+            "SAL"
+          ],
+          "rows": [
+            [
+              2017002,
+              "정호식",
+              "D0001",
+              "팀장",
+              "hosick_jung@grepp.com",
+              "031-8000-1101",
+              "2017-03-01",
+              65000000
+            ],
+            [
+              2018001,
+              "김민석",
+              "D0001",
+              "팀원",
+              "minseock_kim@grepp.com",
+              "031-8000-1102",
+              "2018-03-01",
+              60000000
+            ],
+            [
+              2019001,
+              "김솜이",
+              "D0002",
+              "팀장",
+              "somi_kim@grepp.com",
+              "031-8000-1106",
+              "2019-03-01",
+              60000000
+            ],
+            [
+              2020002,
+              "김연주",
+              "D0002",
+              "팀원",
+              "yeonjoo_kim@grepp.com",
+              "031-8000-1107",
+              "2020-03-01",
+              53000000
+            ],
+            [
+              2020005,
+              "양성태",
+              "D0003",
+              "팀원",
+              "sungtae_yang@grepp.com",
+              "031-8000-1112",
+              "2020-03-01",
+              53000000
+            ]
+          ]
+        },
+        "HR_GRADE": {
+          "columns": [
+            "EMP_NO",
+            "YEAR",
+            "HALF_YEAR",
+            "SCORE"
+          ],
+          "rows": [
+            [
+              2017002,
+              2022,
+              1,
+              92
+            ],
+            [
+              2018001,
+              2022,
+              1,
+              89
+            ],
+            [
+              2019001,
+              2022,
+              1,
+              94
+            ],
+            [
+              2020002,
+              2022,
+              1,
+              90
+            ],
+            [
+              2020005,
+              2022,
+              1,
+              92
+            ],
+            [
+              2017002,
+              2022,
+              2,
+              84
+            ],
+            [
+              2018001,
+              2022,
+              2,
+              89
+            ],
+            [
+              2019001,
+              2022,
+              2,
+              81
+            ],
+            [
+              2020002,
+              2022,
+              2,
+              91
+            ],
+            [
+              2020005,
+              2022,
+              2,
+              81
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "SCORE",
+          "EMP_NO",
+          "EMP_NAME",
+          "POSITION",
+          "EMAIL"
+        ],
+        "rows": [
+          [
+            181,
+            202002,
+            "김연주",
+            "팀원",
+            "yeonjoo_kim@grepp.com"
+          ]
+        ]
+      }
+    }
+  ]
+}

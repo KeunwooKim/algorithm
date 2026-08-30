@@ -1,0 +1,148 @@
+{
+  "id": 284531,
+  "title": "노선별 평균 역 사이 거리 조회하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/284531?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "SUBWAY_DISTANCE",
+      "columns": [
+        {
+          "name": "LINE",
+          "type": "VARCHAR(10)",
+          "nullable": false
+        },
+        {
+          "name": "NO",
+          "type": "NUMBER",
+          "nullable": false
+        },
+        {
+          "name": "ROUTE",
+          "type": "VARCHAR(50)",
+          "nullable": false
+        },
+        {
+          "name": "STATION_NAME",
+          "type": "VARCHAR(100)",
+          "nullable": true
+        },
+        {
+          "name": "D_BETWEEN_DIST",
+          "type": "NUMBER",
+          "nullable": true
+        },
+        {
+          "name": "D_CUMULATIVE",
+          "type": "NUMBER",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "SUBWAY_DISTANCE": {
+          "columns": [
+            "LINE",
+            "NO",
+            "ROUTE",
+            "STATION_NAME",
+            "D_BETWEEN_DIST",
+            "D_CUMULATIVE"
+          ],
+          "rows": [
+            [
+              "2호선",
+              45,
+              "성수지선",
+              "용답",
+              2.3,
+              51.1
+            ],
+            [
+              "2호선",
+              46,
+              "성수지선",
+              "신답",
+              1,
+              52.1
+            ],
+            [
+              "2호선",
+              47,
+              "성수지선",
+              "용두(동대문구청)",
+              0.9,
+              53
+            ],
+            [
+              "2호선",
+              48,
+              "성수지선",
+              "신설동",
+              1.2,
+              54.2
+            ],
+            [
+              "2호선",
+              49,
+              "신정지선",
+              "도림천",
+              1,
+              55.2
+            ],
+            [
+              "2호선",
+              50,
+              "신정지선",
+              "양천구청",
+              1.7,
+              56.9
+            ],
+            [
+              "2호선",
+              51,
+              "신정지선",
+              "신정네거리",
+              1.9,
+              58.8
+            ],
+            [
+              "2호선",
+              52,
+              "신정지선",
+              "까치산",
+              1.4,
+              60.2
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ROUTE",
+          "TOTAL_DISTANCE",
+          "AVERAGE_DISTANCE"
+        ],
+        "rows": [
+          [
+            "신정지선",
+            "6km",
+            "1.5km"
+          ],
+          [
+            "성수지선",
+            "5.4km",
+            "1.35km"
+          ]
+        ]
+      }
+    }
+  ]
+}

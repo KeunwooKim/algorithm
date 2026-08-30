@@ -1,0 +1,65 @@
+{
+  "id": 150369,
+  "title": "택배 배달과 수거하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/150369?language=python3",
+  "level": 2,
+  "part": "2023 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "cap",
+    "n",
+    "deliveries",
+    "pickups"
+  ],
+  "starter": "def solution(cap, n, deliveries, pickups):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        4,
+        5,
+        [
+          1,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          4,
+          0
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "args": [
+        2,
+        7,
+        [
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "expected": 30
+    }
+  ]
+}

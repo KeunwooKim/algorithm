@@ -1,0 +1,40 @@
+{
+  "id": 12909,
+  "title": "올바른 괄호",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12909?language=python3",
+  "level": 2,
+  "part": "스택/큐",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = True\n    \n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return True",
+  "cases": [
+    {
+      "args": [
+        "()()"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "(())()"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        ")()("
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        "(()("
+      ],
+      "expected": false
+    }
+  ]
+}

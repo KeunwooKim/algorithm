@@ -1,0 +1,40 @@
+{
+  "id": 76502,
+  "title": "괄호 회전하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/76502?language=python3",
+  "level": 2,
+  "part": "월간 코드 챌린지 시즌2",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "[](){}"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "}]()[{"
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        "[)(]"
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "}}}"
+      ],
+      "expected": 0
+    }
+  ]
+}

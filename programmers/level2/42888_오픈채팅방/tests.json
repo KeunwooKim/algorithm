@@ -1,0 +1,33 @@
+{
+  "id": 42888,
+  "title": "오픈채팅방 ",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42888?language=python3",
+  "level": 2,
+  "part": "2019 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "record"
+  ],
+  "starter": "def solution(record):\n    answer = []\n    \n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "Enter uid1234 Muzi",
+          "Enter uid4567 Prodo",
+          "Leave uid1234",
+          "Enter uid1234 Prodo",
+          "Change uid4567 Ryan"
+        ]
+      ],
+      "expected": [
+        "Prodo님이 들어왔습니다.",
+        "Ryan님이 들어왔습니다.",
+        "Prodo님이 나갔습니다.",
+        "Prodo님이 들어왔습니다."
+      ]
+    }
+  ]
+}

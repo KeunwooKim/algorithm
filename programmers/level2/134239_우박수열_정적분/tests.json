@@ -1,0 +1,70 @@
+{
+  "id": 134239,
+  "title": "우박수열 정적분",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/134239?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "k",
+    "ranges"
+  ],
+  "starter": "def solution(k, ranges):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        5,
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            3,
+            -3
+          ]
+        ]
+      ],
+      "expected": [
+        33.0,
+        31.5,
+        0.0,
+        -1.0
+      ]
+    },
+    {
+      "args": [
+        3,
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            -2
+          ],
+          [
+            3,
+            -3
+          ]
+        ]
+      ],
+      "expected": [
+        47.0,
+        36.0,
+        12.0
+      ]
+    }
+  ]
+}

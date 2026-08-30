@@ -1,0 +1,28 @@
+{
+  "id": 67257,
+  "title": "수식 최대화",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/67257?language=python3",
+  "level": 2,
+  "part": "2020 카카오 인턴십",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "expression"
+  ],
+  "starter": "def solution(expression):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "100-200*300-500+20"
+      ],
+      "expected": 60420
+    },
+    {
+      "args": [
+        "50*6-3*2"
+      ],
+      "expected": 300
+    }
+  ]
+}

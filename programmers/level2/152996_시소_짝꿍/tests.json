@@ -1,0 +1,28 @@
+{
+  "id": 152996,
+  "title": "시소 짝꿍",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/152996?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "weights"
+  ],
+  "starter": "def solution(weights):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          100,
+          180,
+          360,
+          100,
+          270
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

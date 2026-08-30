@@ -1,0 +1,43 @@
+{
+  "id": 154540,
+  "title": "무인도 여행",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/154540?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "maps"
+  ],
+  "starter": "def solution(maps):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "X591X",
+          "X1X5X",
+          "X231X",
+          "1XXX1"
+        ]
+      ],
+      "expected": [
+        1,
+        1,
+        27
+      ]
+    },
+    {
+      "args": [
+        [
+          "XXX",
+          "XXX",
+          "XXX"
+        ]
+      ],
+      "expected": [
+        -1
+      ]
+    }
+  ]
+}

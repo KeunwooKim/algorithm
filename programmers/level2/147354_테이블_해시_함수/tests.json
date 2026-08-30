@@ -1,0 +1,49 @@
+{
+  "id": 147354,
+  "title": "테이블 해시 함수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/147354?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "data",
+    "col",
+    "row_begin",
+    "row_end"
+  ],
+  "starter": "def solution(data, col, row_begin, row_end):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            1,
+            5,
+            10
+          ],
+          [
+            4,
+            2,
+            9
+          ],
+          [
+            3,
+            8,
+            3
+          ]
+        ],
+        2,
+        2,
+        3
+      ],
+      "expected": 4
+    }
+  ]
+}

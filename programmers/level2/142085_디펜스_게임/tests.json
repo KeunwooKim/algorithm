@@ -1,0 +1,47 @@
+{
+  "id": 142085,
+  "title": "디펜스 게임",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/142085?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "k",
+    "enemy"
+  ],
+  "starter": "def solution(n, k, enemy):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        7,
+        3,
+        [
+          4,
+          2,
+          4,
+          5,
+          3,
+          3,
+          1
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        2,
+        4,
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

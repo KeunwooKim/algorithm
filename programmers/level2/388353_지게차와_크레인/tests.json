@@ -1,0 +1,53 @@
+{
+  "id": 388353,
+  "title": "지게차와 크레인",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/388353?language=python3",
+  "level": 2,
+  "part": "2025 프로그래머스 코드챌린지 1차 예선",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "storage",
+    "requests"
+  ],
+  "starter": "def solution(storage, requests):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "AZWQY",
+          "CAABX",
+          "BBDDA",
+          "ACACA"
+        ],
+        [
+          "A",
+          "BB",
+          "A"
+        ]
+      ],
+      "expected": 11
+    },
+    {
+      "args": [
+        [
+          "HAH",
+          "HBH",
+          "HHH",
+          "HAH",
+          "HBH"
+        ],
+        [
+          "C",
+          "B",
+          "B",
+          "B",
+          "B",
+          "H"
+        ]
+      ],
+      "expected": 4
+    }
+  ]
+}

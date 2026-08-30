@@ -1,0 +1,76 @@
+{
+  "id": 131127,
+  "title": "할인 행사",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131127?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "want",
+    "number",
+    "discount"
+  ],
+  "starter": "def solution(want, number, discount):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "banana",
+          "apple",
+          "rice",
+          "pork",
+          "pot"
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          "chicken",
+          "apple",
+          "apple",
+          "banana",
+          "rice",
+          "apple",
+          "pork",
+          "banana",
+          "pork",
+          "rice",
+          "pot",
+          "banana",
+          "apple",
+          "banana"
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        [
+          "apple"
+        ],
+        [
+          10
+        ],
+        [
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana",
+          "banana"
+        ]
+      ],
+      "expected": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 42885,
+  "title": "구명보트",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42885?language=python3",
+  "level": 2,
+  "part": "탐욕법(Greedy)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "people",
+    "limit"
+  ],
+  "starter": "def solution(people, limit):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          70,
+          50,
+          80,
+          50
+        ],
+        100
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        [
+          70,
+          80,
+          50
+        ],
+        100
+      ],
+      "expected": 3
+    }
+  ]
+}

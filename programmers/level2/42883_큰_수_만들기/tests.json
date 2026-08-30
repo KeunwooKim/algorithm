@@ -1,0 +1,38 @@
+{
+  "id": 42883,
+  "title": "큰 수 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42883?language=python3",
+  "level": 2,
+  "part": "탐욕법(Greedy)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "number",
+    "k"
+  ],
+  "starter": "def solution(number, k):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "1924",
+        2
+      ],
+      "expected": "94"
+    },
+    {
+      "args": [
+        "1231234",
+        3
+      ],
+      "expected": "3234"
+    },
+    {
+      "args": [
+        "4177252841",
+        4
+      ],
+      "expected": "775841"
+    }
+  ]
+}

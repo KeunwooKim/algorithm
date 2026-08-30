@@ -1,0 +1,34 @@
+{
+  "id": 42584,
+  "title": "주식가격",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42584?language=python3",
+  "level": 2,
+  "part": "스택/큐",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "prices"
+  ],
+  "starter": "def solution(prices):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        4,
+        3,
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}

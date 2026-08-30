@@ -1,0 +1,40 @@
+{
+  "id": 84512,
+  "title": "모음사전",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/84512?language=python3",
+  "level": 2,
+  "part": "완전탐색",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "word"
+  ],
+  "starter": "def solution(word):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "AAAAE"
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        "AAAE"
+      ],
+      "expected": 10
+    },
+    {
+      "args": [
+        "I"
+      ],
+      "expected": 1563
+    },
+    {
+      "args": [
+        "EIO"
+      ],
+      "expected": 1189
+    }
+  ]
+}

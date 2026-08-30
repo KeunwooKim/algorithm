@@ -1,0 +1,117 @@
+{
+  "id": 17680,
+  "title": "[1차] 캐시",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17680?language=python3",
+  "level": 2,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "cacheSize",
+    "cities"
+  ],
+  "starter": "def solution(cacheSize, cities):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        [
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "NewYork",
+          "LA",
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "NewYork",
+          "LA"
+        ]
+      ],
+      "expected": 50
+    },
+    {
+      "args": [
+        3,
+        [
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "Jeju",
+          "Pangyo",
+          "Seoul"
+        ]
+      ],
+      "expected": 21
+    },
+    {
+      "args": [
+        2,
+        [
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "NewYork",
+          "LA",
+          "SanFrancisco",
+          "Seoul",
+          "Rome",
+          "Paris",
+          "Jeju",
+          "NewYork",
+          "Rome"
+        ]
+      ],
+      "expected": 60
+    },
+    {
+      "args": [
+        5,
+        [
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "NewYork",
+          "LA",
+          "SanFrancisco",
+          "Seoul",
+          "Rome",
+          "Paris",
+          "Jeju",
+          "NewYork",
+          "Rome"
+        ]
+      ],
+      "expected": 52
+    },
+    {
+      "args": [
+        2,
+        [
+          "Jeju",
+          "Pangyo",
+          "NewYork",
+          "newyork"
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "args": [
+        0,
+        [
+          "Jeju",
+          "Pangyo",
+          "Seoul",
+          "NewYork",
+          "LA"
+        ]
+      ],
+      "expected": 25
+    }
+  ]
+}

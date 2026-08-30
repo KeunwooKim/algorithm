@@ -1,0 +1,26 @@
+{
+  "id": 148652,
+  "title": "유사 칸토어 비트열",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/148652?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "l",
+    "r"
+  ],
+  "starter": "def solution(n, l, r):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        4,
+        17
+      ],
+      "expected": 8
+    }
+  ]
+}

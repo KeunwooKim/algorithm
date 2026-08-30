@@ -1,0 +1,142 @@
+{
+  "id": 164672,
+  "title": "조건에 부합하는 중고거래 상태 조회하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/164672?language=mysql",
+  "level": 2,
+  "part": "String, Date",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "USED_GOODS_BOARD",
+      "columns": [
+        {
+          "name": "BOARD_ID",
+          "type": "VARCHAR(5)",
+          "nullable": false
+        },
+        {
+          "name": "WRITER_ID",
+          "type": "VARCHAR(50)",
+          "nullable": false
+        },
+        {
+          "name": "TITLE",
+          "type": "VARCHAR(100)",
+          "nullable": false
+        },
+        {
+          "name": "CONTENTS",
+          "type": "VARCHAR(1000)",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "NUMBER",
+          "nullable": false
+        },
+        {
+          "name": "CREATED_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "STATUS",
+          "type": "VARCHAR(10)",
+          "nullable": false
+        },
+        {
+          "name": "VIEWS",
+          "type": "NUMBER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "USED_GOODS_BOARD": {
+          "columns": [
+            "BOARD_ID",
+            "WRITER_ID",
+            "TITLE",
+            "CONTENTS",
+            "PRICE",
+            "CREATED_DATE",
+            "STATUS",
+            "VIEWS"
+          ],
+          "rows": [
+            [
+              "B0007",
+              "s2s2123",
+              "커피글라인더",
+              "새상품처럼 깨끗합니다.",
+              7000,
+              "2022-10-04",
+              "DONE",
+              210
+            ],
+            [
+              "B0008",
+              "hong02",
+              "자전거 판매합니다",
+              "출퇴근용으로 구매했다가 사용하지 않아서 내놔요",
+              40000,
+              "2022-10-04",
+              "SALE",
+              301
+            ],
+            [
+              "B0009",
+              "yawoong67",
+              "선반 팝니다",
+              "6단 선반. 환불 반품 안됩니다.",
+              12000,
+              "2022-10-05",
+              "DONE",
+              202
+            ],
+            [
+              "B0010",
+              "keel1990",
+              "철제선반5단",
+              "철제선반 5단 조립식 팜",
+              10000,
+              "2022-10-05",
+              "SALE",
+              194
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "BOARD_ID",
+          "WRITER_ID",
+          "TITLE",
+          "PRICE",
+          "STATUS"
+        ],
+        "rows": [
+          [
+            "B0010",
+            "keel1990",
+            "철제선반5단",
+            10000,
+            "판매중"
+          ],
+          [
+            "B0009",
+            "yawoong67",
+            "선반 팝니다",
+            12000,
+            "거래완료"
+          ]
+        ]
+      }
+    }
+  ]
+}

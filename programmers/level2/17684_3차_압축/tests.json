@@ -1,0 +1,64 @@
+{
+  "id": 17684,
+  "title": "[3차] 압축",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17684?language=python3",
+  "level": 2,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "msg"
+  ],
+  "starter": "def solution(msg):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "KAKAO"
+      ],
+      "expected": [
+        11,
+        1,
+        27,
+        15
+      ]
+    },
+    {
+      "args": [
+        "TOBEORNOTTOBEORTOBEORNOT"
+      ],
+      "expected": [
+        20,
+        15,
+        2,
+        5,
+        15,
+        18,
+        14,
+        15,
+        20,
+        27,
+        29,
+        31,
+        36,
+        30,
+        32,
+        34
+      ]
+    },
+    {
+      "args": [
+        "ABABABABABABABAB"
+      ],
+      "expected": [
+        1,
+        2,
+        27,
+        29,
+        28,
+        31,
+        30
+      ]
+    }
+  ]
+}

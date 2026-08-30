@@ -1,0 +1,26 @@
+{
+  "id": 12985,
+  "title": "예상 대진표",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12985?language=python3",
+  "level": 2,
+  "part": "2017 팁스타운",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "a",
+    "b"
+  ],
+  "starter": "def solution(n,a,b):\n    answer = 0\n\n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        8,
+        4,
+        7
+      ],
+      "expected": 3
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": 131115,
+  "title": "가격이 제일 비싼 식품의 정보 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131115?language=mysql",
+  "level": 2,
+  "part": "SUM, MAX, MIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "FOOD_PRODUCT",
+      "columns": [
+        {
+          "name": "PRODUCT_ID",
+          "type": "VARCHAR(10)",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_NAME",
+          "type": "VARCHAR(50)",
+          "nullable": false
+        },
+        {
+          "name": "PRODUCT_CD",
+          "type": "VARCHAR(10)",
+          "nullable": true
+        },
+        {
+          "name": "CATEGORY",
+          "type": "VARCHAR(10)",
+          "nullable": true
+        },
+        {
+          "name": "PRICE",
+          "type": "NUMBER",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "FOOD_PRODUCT": {
+          "columns": [
+            "PRODUCT_ID",
+            "PRODUCT_NAME",
+            "PRODUCT_CD",
+            "CATEGORY",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              "P0020",
+              "맛있는산초유",
+              "CD_OL00010",
+              "식용유",
+              6500
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "PRODUCT_ID",
+          "PRODUCT_NAME",
+          "PRODUCT_CD",
+          "CATEGORY",
+          "PRICE"
+        ],
+        "rows": [
+          [
+            "P0020",
+            "맛있는산초유",
+            "CD_OL00010",
+            "식용유",
+            6500
+          ]
+        ]
+      }
+    }
+  ]
+}

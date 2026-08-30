@@ -1,0 +1,64 @@
+{
+  "id": 81302,
+  "title": "거리두기 확인하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/81302?language=python3",
+  "level": 2,
+  "part": "2021 카카오 채용연계형 인턴십",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "places"
+  ],
+  "starter": "def solution(places):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            "POOOP",
+            "OXXOX",
+            "OPXPX",
+            "OOXOX",
+            "POXXP"
+          ],
+          [
+            "POOPX",
+            "OXPXP",
+            "PXXXO",
+            "OXXXO",
+            "OOOPP"
+          ],
+          [
+            "PXOPX",
+            "OXOXP",
+            "OXPOX",
+            "OXXOP",
+            "PXPOX"
+          ],
+          [
+            "OOOXX",
+            "XOOOX",
+            "OOOXX",
+            "OXOOX",
+            "OOOOO"
+          ],
+          [
+            "PXPXP",
+            "XPXPX",
+            "PXPXP",
+            "XPXPX",
+            "PXPXP"
+          ]
+        ]
+      ],
+      "expected": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

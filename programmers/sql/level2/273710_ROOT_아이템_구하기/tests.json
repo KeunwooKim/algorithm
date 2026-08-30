@@ -1,0 +1,142 @@
+{
+  "id": 273710,
+  "title": "ROOT 아이템 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/273710?language=mysql",
+  "level": 2,
+  "part": "IS NULL",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "ITEM_INFO",
+      "columns": [
+        {
+          "name": "ITEM_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "ITEM_NAME",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "RARITY",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "ITEM_TREE",
+      "columns": [
+        {
+          "name": "ITEM_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PARENT_ITEM_ID",
+          "type": "INTEGER",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ITEM_INFO": {
+          "columns": [
+            "ITEM_ID",
+            "ITEM_NAME",
+            "RARITY",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              0,
+              "ITEM_A",
+              "COMMON",
+              10000
+            ],
+            [
+              1,
+              "ITEM_B",
+              "LEGEND",
+              9000
+            ],
+            [
+              2,
+              "ITEM_C",
+              "LEGEND",
+              11000
+            ],
+            [
+              3,
+              "ITEM_D",
+              "UNIQUE",
+              10000
+            ],
+            [
+              4,
+              "ITEM_E",
+              "LEGEND",
+              12000
+            ]
+          ]
+        },
+        "ITEM_TREE": {
+          "columns": [
+            "ITEM_ID",
+            "PARENT_ITEM_ID"
+          ],
+          "rows": [
+            [
+              0,
+              null
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              null
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ITEM_ID",
+          "ITEM_NAME"
+        ],
+        "rows": [
+          [
+            0,
+            "ITEM_A"
+          ],
+          [
+            3,
+            "ITEM_D"
+          ]
+        ]
+      }
+    }
+  ]
+}

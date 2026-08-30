@@ -1,0 +1,42 @@
+{
+  "id": 154538,
+  "title": "숫자 변환하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/154538?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "x",
+    "y",
+    "n"
+  ],
+  "starter": "def solution(x, y, n):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        10,
+        40,
+        5
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        10,
+        40,
+        30
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        2,
+        5,
+        4
+      ],
+      "expected": -1
+    }
+  ]
+}

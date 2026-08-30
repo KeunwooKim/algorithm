@@ -1,0 +1,24 @@
+{
+  "id": 181187,
+  "title": "두 원 사이의 정수 쌍",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/181187?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "r1",
+    "r2"
+  ],
+  "starter": "def solution(r1, r2):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        3
+      ],
+      "expected": 20
+    }
+  ]
+}

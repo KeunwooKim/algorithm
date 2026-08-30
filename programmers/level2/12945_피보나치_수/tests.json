@@ -1,0 +1,28 @@
+{
+  "id": 12945,
+  "title": "피보나치 수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12945?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n"
+  ],
+  "starter": "def solution(n):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        5
+      ],
+      "expected": 5
+    }
+  ]
+}

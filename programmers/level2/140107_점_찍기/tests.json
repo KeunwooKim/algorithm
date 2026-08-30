@@ -1,0 +1,31 @@
+{
+  "id": 140107,
+  "title": "점 찍기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/140107?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "k",
+    "d"
+  ],
+  "starter": "def solution(k, d):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        4
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        1,
+        5
+      ],
+      "expected": 26
+    }
+  ]
+}

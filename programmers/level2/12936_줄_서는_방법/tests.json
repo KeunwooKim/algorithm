@@ -1,0 +1,28 @@
+{
+  "id": 12936,
+  "title": "줄 서는 방법",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12936?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "k"
+  ],
+  "starter": "def solution(n, k):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        5
+      ],
+      "expected": [
+        3,
+        1,
+        2
+      ]
+    }
+  ]
+}

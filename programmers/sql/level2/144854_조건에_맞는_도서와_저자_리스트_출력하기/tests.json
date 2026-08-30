@@ -1,0 +1,130 @@
+{
+  "id": 144854,
+  "title": "조건에 맞는 도서와 저자 리스트 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/144854?language=mysql",
+  "level": 2,
+  "part": "JOIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "BOOK",
+      "columns": [
+        {
+          "name": "BOOK_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CATEGORY",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "AUTHOR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PUBLISHED_DATE",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "AUTHOR",
+      "columns": [
+        {
+          "name": "AUTHOR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "AUTHOR_NAME",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "BOOK": {
+          "columns": [
+            "BOOK_ID",
+            "CATEGORY",
+            "AUTHOR_ID",
+            "PRICE",
+            "PUBLISHED_DATE"
+          ],
+          "rows": [
+            [
+              1,
+              "인문",
+              1,
+              10000,
+              "2020-01-01"
+            ],
+            [
+              2,
+              "경제",
+              1,
+              9000,
+              "2021-04-11"
+            ],
+            [
+              3,
+              "경제",
+              2,
+              11000,
+              "2021-02-05"
+            ]
+          ]
+        },
+        "AUTHOR": {
+          "columns": [
+            "AUTHOR_ID",
+            "AUTHOR_NAME"
+          ],
+          "rows": [
+            [
+              1,
+              "홍길동"
+            ],
+            [
+              2,
+              "김영호"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "BOOK_ID",
+          "AUTHOR_NAME",
+          "PUBLISHED_DATE"
+        ],
+        "rows": [
+          [
+            3,
+            "김영호",
+            "2021-02-05"
+          ],
+          [
+            2,
+            "홍길동",
+            "2021-04-11"
+          ]
+        ]
+      }
+    }
+  ]
+}

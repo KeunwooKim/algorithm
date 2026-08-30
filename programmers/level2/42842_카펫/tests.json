@@ -1,0 +1,47 @@
+{
+  "id": 42842,
+  "title": "카펫",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42842?language=python3",
+  "level": 2,
+  "part": "완전탐색",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "brown",
+    "yellow"
+  ],
+  "starter": "def solution(brown, yellow):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        10,
+        2
+      ],
+      "expected": [
+        4,
+        3
+      ]
+    },
+    {
+      "args": [
+        8,
+        1
+      ],
+      "expected": [
+        3,
+        3
+      ]
+    },
+    {
+      "args": [
+        24,
+        24
+      ],
+      "expected": [
+        8,
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 92335,
+  "title": "k진수에서 소수 개수 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/92335?language=python3",
+  "level": 2,
+  "part": "2022 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "k"
+  ],
+  "starter": "def solution(n, k):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        437674,
+        3
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        110011,
+        10
+      ],
+      "expected": 2
+    }
+  ]
+}

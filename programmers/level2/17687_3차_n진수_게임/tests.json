@@ -1,0 +1,46 @@
+{
+  "id": 17687,
+  "title": "[3차] n진수 게임",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17687?language=python3",
+  "level": 2,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "t",
+    "m",
+    "p"
+  ],
+  "starter": "def solution(n, t, m, p):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        2,
+        4,
+        2,
+        1
+      ],
+      "expected": "0111"
+    },
+    {
+      "args": [
+        16,
+        16,
+        2,
+        1
+      ],
+      "expected": "02468ACE11111111"
+    },
+    {
+      "args": [
+        16,
+        16,
+        2,
+        2
+      ],
+      "expected": "13579BDF01234567"
+    }
+  ]
+}

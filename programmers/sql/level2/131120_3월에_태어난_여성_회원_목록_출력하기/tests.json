@@ -1,0 +1,110 @@
+{
+  "id": 131120,
+  "title": "3월에 태어난 여성 회원 목록 출력하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131120?language=mysql",
+  "level": 2,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "MEMBER_PROFILE",
+      "columns": [
+        {
+          "name": "MEMBER_ID",
+          "type": "VARCHAR(100)",
+          "nullable": false
+        },
+        {
+          "name": "MEMBER_NAME",
+          "type": "VARCHAR(50)",
+          "nullable": false
+        },
+        {
+          "name": "TLNO",
+          "type": "VARCHAR(50)",
+          "nullable": true
+        },
+        {
+          "name": "GENDER",
+          "type": "VARCHAR(1)",
+          "nullable": true
+        },
+        {
+          "name": "DATE_OF_BIRTH",
+          "type": "DATE",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "MEMBER_PROFILE": {
+          "columns": [
+            "MEMBER_ID",
+            "MEMBER_NAME",
+            "TLNO",
+            "GENDER",
+            "DATE_OF_BIRTH"
+          ],
+          "rows": [
+            [
+              "jiho92@naver.com",
+              "이지호",
+              "01076432111",
+              "W",
+              "1992-02-12"
+            ],
+            [
+              "jiyoon22@hotmail.com",
+              "김지윤",
+              "01032324117",
+              "W",
+              "1992-02-22"
+            ],
+            [
+              "jihoon93@hanmail.net",
+              "김지훈",
+              "01023258688",
+              "M",
+              "1993-02-23"
+            ],
+            [
+              "seoyeons@naver.com",
+              "박서연",
+              "01076482209",
+              "W",
+              "1993-03-16"
+            ],
+            [
+              "yoonsy94@gmail.com",
+              "윤서연",
+              null,
+              "W",
+              "1994-03-19"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "MEMBER_ID",
+          "MEMBER_NAME",
+          "GENDER",
+          "DATE_OF_BIRTH"
+        ],
+        "rows": [
+          [
+            "seoyeons@naver.com",
+            "박서연",
+            "W",
+            "1993-03-16"
+          ]
+        ]
+      }
+    }
+  ]
+}

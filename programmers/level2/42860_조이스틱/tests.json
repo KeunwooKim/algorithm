@@ -1,0 +1,28 @@
+{
+  "id": 42860,
+  "title": "조이스틱",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42860?language=python3",
+  "level": 2,
+  "part": "탐욕법(Greedy)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "name"
+  ],
+  "starter": "def solution(name):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "JEROEN"
+      ],
+      "expected": 56
+    },
+    {
+      "args": [
+        "JAN"
+      ],
+      "expected": 23
+    }
+  ]
+}

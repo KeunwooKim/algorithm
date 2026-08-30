@@ -1,8 +1,16 @@
 #!/usr/bin/env python3
-"""프로그래머스 Level 1 (Python3 + MySQL) 문제와 입출력 예 테스트케이스를 가져온다."""
+"""프로그래머스 문제(Python3 + MySQL)와 입출력 예 테스트케이스를 레벨별로 가져온다.
+
+사용법:
+  python scripts/fetch_problems.py                 # Level 1 (캐시 사용)
+  python scripts/fetch_problems.py --level 2       # Level 2
+  python scripts/fetch_problems.py --level 1 2     # 여러 레벨
+  python scripts/fetch_problems.py --level 2 --refresh  # 프로그래머스에서 다시 받기
+"""
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 import time
@@ -28,6 +36,12 @@ USER_AGENT = "Mozilla/5.0 (compatible; algorithm-practice; +https://github.com/K
 CACHE_DIR = PROGRAMMERS_ROOT / ".cache" / "lessons"
 
 
+def catalog_path(level: int) -> Path:
+    if level == 1:
+        return PROGRAMMERS_ROOT / "catalog.json"
+    return PROGRAMMERS_ROOT / f"catalog-level{level}.json"
+
+
 def http_get(url: str, params: dict | None = None) -> bytes:
     if params:
         url = url + "?" + urllib.parse.urlencode(params, doseq=True)
@@ -36,7 +50,7 @@ def http_get(url: str, params: dict | None = None) -> bytes:
         return response.read()
 
 
-def fetch_level1_list() -> list[dict]:
+def fetch_level_list(level: int) -> list[dict]:
     items: list[dict] = []
     page = 1
     while True:
@@ -47,7 +61,7 @@ def fetch_level1_list() -> list[dict]:
                     "page": page,
                     "perPage": 20,
                     "order": "recent",
-                    "levels[]": 1,
+                    "levels[]": level,
                     "languages[]": ["mysql", "python3"],
                 },
             )
@@ -73,14 +87,14 @@ def lesson_html(problem_id: int, language: str, refresh: bool) -> str:
     return html_text
 
 
-def write_algorithm(item: dict, html_text: str, overwrite_stub: bool) -> dict:
+def write_algorithm(item: dict, html_text: str, level: int, overwrite_stub: bool) -> dict:
     problem_id = item["id"]
     title = item["title"]
     starter = extract_starter(html_text) or "def solution(*args):\n    return None\n"
     params = parse_signature(starter)
     interface = extract_attr(html_text, "data-interface-type") or "function"
     cases = algorithm_cases(html_text, params, interface)
-    folder = PROGRAMMERS_ROOT / "level1" / problem_dirname(problem_id, title)
+    folder = PROGRAMMERS_ROOT / f"level{level}" / problem_dirname(problem_id, title)
     folder.mkdir(parents=True, exist_ok=True)
     solution_path = folder / "solution.py"
     if overwrite_stub or not solution_path.exists():
@@ -89,7 +103,7 @@ def write_algorithm(item: dict, html_text: str, overwrite_stub: bool) -> dict:
         "id": problem_id,
         "title": title,
         "url": f"https://school.programmers.co.kr/learn/courses/30/lessons/{problem_id}?language=python3",
-        "level": item.get("level", 1),
+        "level": item.get("level", level),
         "part": item.get("partTitle"),
         "category": "algorithm",
         "language": "python3",
@@ -102,12 +116,12 @@ def write_algorithm(item: dict, html_text: str, overwrite_stub: bool) -> dict:
     return {"id": problem_id, "title": title, "kind": "algorithm", "cases": len(cases), "dir": str(folder.relative_to(PROGRAMMERS_ROOT))}
 
 
-def write_database(item: dict, html_text: str, overwrite_stub: bool) -> dict:
+def write_database(item: dict, html_text: str, level: int, overwrite_stub: bool) -> dict:
     problem_id = item["id"]
     title = item["title"]
     starter = extract_starter(html_text) or "-- 코드를 작성해주세요\n"
     payload = database_payload(html_text)
-    folder = PROGRAMMERS_ROOT / "sql" / "level1" / problem_dirname(problem_id, title)
+    folder = PROGRAMMERS_ROOT / "sql" / f"level{level}" / problem_dirname(problem_id, title)
     folder.mkdir(parents=True, exist_ok=True)
     solution_path = folder / "solution.sql"
     if overwrite_stub or not solution_path.exists():
@@ -116,7 +130,7 @@ def write_database(item: dict, html_text: str, overwrite_stub: bool) -> dict:
         "id": problem_id,
         "title": title,
         "url": f"https://school.programmers.co.kr/learn/courses/30/lessons/{problem_id}?language=mysql",
-        "level": item.get("level", 1),
+        "level": item.get("level", level),
         "part": item.get("partTitle"),
         "category": "database",
         "language": "mysql",
@@ -134,10 +148,9 @@ def write_database(item: dict, html_text: str, overwrite_stub: bool) -> dict:
     }
 
 
-def main() -> int:
-    refresh = "--refresh" in sys.argv
-    print("Level 1 목록을 가져오는 중...")
-    items = fetch_level1_list()
+def fetch_level(level: int, refresh: bool) -> None:
+    print(f"Level {level} 목록을 가져오는 중...")
+    items = fetch_level_list(level)
     print(f"총 {len(items)}문제")
 
     catalog = []
@@ -149,24 +162,38 @@ def main() -> int:
         category = extract_attr(html_py, "data-challenge-category") or "algorithm"
         if category == "database":
             html_sql = lesson_html(problem_id, "mysql", refresh)
-            info = write_database(item, html_sql, overwrite_stub=False)
+            info = write_database(item, html_sql, level, overwrite_stub=False)
         else:
-            info = write_algorithm(item, html_py, overwrite_stub=False)
+            info = write_algorithm(item, html_py, level, overwrite_stub=False)
         catalog.append({**item, **info})
         if info["cases"] == 0:
             missing_cases.append(info)
 
     dump_json(
-        PROGRAMMERS_ROOT / "catalog.json",
+        catalog_path(level),
         {
-            "source": "https://school.programmers.co.kr/learn/challenges?order=recent&levels=1&languages=mysql,python3",
+            "source": f"https://school.programmers.co.kr/learn/challenges?order=recent&levels={level}&languages=mysql,python3",
+            "level": level,
             "count": len(catalog),
             "problems": catalog,
         },
     )
-    print(f"완료: {len(catalog)}문제, 샘플 케이스 없음: {len(missing_cases)}")
+    print(f"완료: Level {level} {len(catalog)}문제, 샘플 케이스 없음: {len(missing_cases)}")
     for info in missing_cases:
         print(f"  - {info['id']} {info['title']} ({info['kind']})")
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="프로그래머스 문제·입출력 예 수집")
+    parser.add_argument("--level", nargs="+", type=int, default=[1], help="수집할 레벨 (기본 1)")
+    parser.add_argument("--refresh", action="store_true", help="프로그래머스에서 HTML을 다시 받는다")
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    for level in args.level:
+        fetch_level(level, args.refresh)
     return 0
 
 

@@ -1,0 +1,54 @@
+{
+  "id": 42578,
+  "title": "의상",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42578?language=python3",
+  "level": 2,
+  "part": "해시",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "clothes"
+  ],
+  "starter": "def solution(clothes):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            "yellow_hat",
+            "headgear"
+          ],
+          [
+            "blue_sunglasses",
+            "eyewear"
+          ],
+          [
+            "green_turban",
+            "headgear"
+          ]
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        [
+          [
+            "crow_mask",
+            "face"
+          ],
+          [
+            "blue_sunglasses",
+            "face"
+          ],
+          [
+            "smoky_makeup",
+            "face"
+          ]
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": 12981,
+  "title": "영어 끝말잇기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12981?language=python3",
+  "level": 2,
+  "part": "Summer/Winter Coding(~2018)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "n",
+    "words"
+  ],
+  "starter": "def solution(n, words):\n    answer = []\n\n    # [실행] 버튼을 누르면 출력 값을 볼 수 있습니다.\n    print('Hello Python')\n\n    return answer",
+  "cases": [
+    {
+      "args": [
+        3,
+        [
+          "tank",
+          "kick",
+          "know",
+          "wheel",
+          "land",
+          "dream",
+          "mother",
+          "robot",
+          "tank"
+        ]
+      ],
+      "expected": [
+        3,
+        3
+      ]
+    },
+    {
+      "args": [
+        5,
+        [
+          "hello",
+          "observe",
+          "effect",
+          "take",
+          "either",
+          "recognize",
+          "encourage",
+          "ensure",
+          "establish",
+          "hang",
+          "gather",
+          "refer",
+          "reference",
+          "estimate",
+          "executive"
+        ]
+      ],
+      "expected": [
+        0,
+        0
+      ]
+    },
+    {
+      "args": [
+        2,
+        [
+          "hello",
+          "one",
+          "even",
+          "never",
+          "now",
+          "world",
+          "draw"
+        ]
+      ],
+      "expected": [
+        1,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": 59046,
+  "title": "루시와 엘라 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59046?language=mysql",
+  "level": 2,
+  "part": "String, Date",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ANIMAL_INS",
+      "columns": [
+        {
+          "name": "ANIMAL_ID",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "ANIMAL_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "DATETIME",
+          "type": "DATETIME",
+          "nullable": false
+        },
+        {
+          "name": "INTAKE_CONDITION",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "NAME",
+          "type": "VARCHAR(N)",
+          "nullable": true
+        },
+        {
+          "name": "SEX_UPON_INTAKE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ANIMAL_INS": {
+          "columns": [
+            "ANIMAL_ID",
+            "ANIMAL_TYPE",
+            "DATETIME",
+            "INTAKE_CONDITION",
+            "NAME",
+            "SEX_UPON_INTAKE"
+          ],
+          "rows": [
+            [
+              "A373219",
+              "Cat",
+              "2014-07-29 11:43:00",
+              "Normal",
+              "Ella",
+              "Spayed Female"
+            ],
+            [
+              "A377750",
+              "Dog",
+              "2017-10-25 17:17:00",
+              "Normal",
+              "Lucy",
+              "Spayed Female"
+            ],
+            [
+              "A353259",
+              "Dog",
+              "2016-05-08 12:57:00",
+              "Injured",
+              "Bj",
+              "Neutered Male"
+            ],
+            [
+              "A354540",
+              "Cat",
+              "2014-12-11 11:48:00",
+              "Normal",
+              "Tux",
+              "Neutered Male"
+            ],
+            [
+              "A354597",
+              "Cat",
+              "2014-05-02 12:16:00",
+              "Normal",
+              "Ariel",
+              "Spayed Female"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ANIMAL_ID",
+          "NAME",
+          "SEX_UPON_INTAKE"
+        ],
+        "rows": [
+          [
+            "A373219",
+            "Ella",
+            "Spayed Female"
+          ],
+          [
+            "A377750",
+            "Lucy",
+            "Spayed Female"
+          ]
+        ]
+      }
+    }
+  ]
+}

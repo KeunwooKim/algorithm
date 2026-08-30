@@ -1,0 +1,64 @@
+{
+  "id": 118667,
+  "title": "두 큐 합 같게 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/118667?language=python3",
+  "level": 2,
+  "part": "2022 KAKAO TECH INTERNSHIP",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "queue1",
+    "queue2"
+  ],
+  "starter": "def solution(queue1, queue2):\n    answer = -2\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          3,
+          2,
+          7,
+          2
+        ],
+        [
+          4,
+          6,
+          5,
+          1
+        ]
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          10,
+          1,
+          2
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "expected": -1
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": 169199,
+  "title": "리코쳇 로봇",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/169199?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "board"
+  ],
+  "starter": "def solution(board):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "...D..R",
+          ".D.G...",
+          "....D.D",
+          "D....D.",
+          "..D...."
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        [
+          ".D.R",
+          "....",
+          ".G..",
+          "...D"
+        ]
+      ],
+      "expected": -1
+    }
+  ]
+}

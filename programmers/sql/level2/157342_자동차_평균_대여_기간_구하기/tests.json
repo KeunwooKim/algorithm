@@ -1,0 +1,105 @@
+{
+  "id": 157342,
+  "title": "자동차 평균 대여 기간 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/157342?language=mysql",
+  "level": 2,
+  "part": "String, Date",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "CAR_RENTAL_COMPANY_RENTAL_HISTORY",
+      "columns": [
+        {
+          "name": "HISTORY_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "CAR_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "START_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "END_DATE",
+          "type": "DATE",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "CAR_RENTAL_COMPANY_RENTAL_HISTORY": {
+          "columns": [
+            "HISTORY_ID",
+            "CAR_ID",
+            "START_DATE",
+            "END_DATE"
+          ],
+          "rows": [
+            [
+              1,
+              1,
+              "2022-09-27",
+              "2022-10-01"
+            ],
+            [
+              2,
+              1,
+              "2022-10-03",
+              "2022-11-04"
+            ],
+            [
+              3,
+              2,
+              "2022-09-05",
+              "2022-09-05"
+            ],
+            [
+              4,
+              2,
+              "2022-09-08",
+              "2022-09-10"
+            ],
+            [
+              5,
+              3,
+              "2022-09-16",
+              "2022-10-15"
+            ],
+            [
+              6,
+              1,
+              "2022-11-07",
+              "2022-12-06"
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "CAR_ID",
+          "AVERAGE_DURATION"
+        ],
+        "rows": [
+          [
+            3,
+            30.0
+          ],
+          [
+            1,
+            22.7
+          ]
+        ]
+      }
+    }
+  ]
+}

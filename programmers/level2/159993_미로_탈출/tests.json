@@ -1,0 +1,40 @@
+{
+  "id": 159993,
+  "title": "미로 탈출",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/159993?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "maps"
+  ],
+  "starter": "def solution(maps):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "SOOOL",
+          "XXXXO",
+          "OOOOO",
+          "OXXXX",
+          "OOOOE"
+        ]
+      ],
+      "expected": 16
+    },
+    {
+      "args": [
+        [
+          "LOOXS",
+          "OOOOX",
+          "OOOOO",
+          "OOOOO",
+          "EOOOO"
+        ]
+      ],
+      "expected": -1
+    }
+  ]
+}

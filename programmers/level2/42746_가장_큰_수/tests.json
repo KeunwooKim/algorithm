@@ -1,0 +1,38 @@
+{
+  "id": 42746,
+  "title": "가장 큰 수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42746?language=python3",
+  "level": 2,
+  "part": "정렬",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "numbers"
+  ],
+  "starter": "def solution(numbers):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          6,
+          10,
+          2
+        ]
+      ],
+      "expected": "6210"
+    },
+    {
+      "args": [
+        [
+          3,
+          30,
+          34,
+          5,
+          9
+        ]
+      ],
+      "expected": "9534330"
+    }
+  ]
+}

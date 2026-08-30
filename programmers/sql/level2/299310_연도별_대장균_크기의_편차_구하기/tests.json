@@ -1,0 +1,140 @@
+{
+  "id": 299310,
+  "title": "연도별 대장균 크기의 편차 구하기 ",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/299310?language=mysql",
+  "level": 2,
+  "part": "SUM, MAX, MIN",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "ECOLI_DATA",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PARENT_ID",
+          "type": "INTEGER",
+          "nullable": true
+        },
+        {
+          "name": "SIZE_OF_COLONY",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "DIFFERENTIATION_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "GENOTYPE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ECOLI_DATA": {
+          "columns": [
+            "ID",
+            "PARENT_ID",
+            "SIZE_OF_COLONY",
+            "DIFFERENTIATION_DATE",
+            "GENOTYPE"
+          ],
+          "rows": [
+            [
+              1,
+              null,
+              10,
+              "2019/01/01",
+              5
+            ],
+            [
+              2,
+              null,
+              2,
+              "2019/01/01",
+              3
+            ],
+            [
+              3,
+              1,
+              100,
+              "2020/01/01",
+              4
+            ],
+            [
+              4,
+              2,
+              10,
+              "2020/01/01",
+              4
+            ],
+            [
+              5,
+              2,
+              17,
+              "2020/01/01",
+              6
+            ],
+            [
+              6,
+              4,
+              101,
+              "2021/01/01",
+              22
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "YEAR",
+          "YEAR_DEV",
+          "ID"
+        ],
+        "rows": [
+          [
+            2019,
+            0,
+            1
+          ],
+          [
+            2019,
+            8,
+            2
+          ],
+          [
+            2020,
+            0,
+            3
+          ],
+          [
+            2020,
+            83,
+            5
+          ],
+          [
+            2020,
+            90,
+            4
+          ],
+          [
+            2021,
+            0,
+            6
+          ]
+        ]
+      }
+    }
+  ]
+}

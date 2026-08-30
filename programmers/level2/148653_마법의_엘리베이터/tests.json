@@ -1,0 +1,28 @@
+{
+  "id": 148653,
+  "title": "마법의 엘리베이터",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/148653?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "storey"
+  ],
+  "starter": "def solution(storey):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        16
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        2554
+      ],
+      "expected": 16
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 273711,
+  "title": "업그레이드 된 아이템 구하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/273711?language=mysql",
+  "level": 2,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "ITEM_INFO",
+      "columns": [
+        {
+          "name": "ITEM_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "ITEM_NAME",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "RARITY",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PRICE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "ITEM_TREE",
+      "columns": [
+        {
+          "name": "ITEM_ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PARENT_ITEM_ID",
+          "type": "INTEGER",
+          "nullable": true
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ITEM_INFO": {
+          "columns": [
+            "ITEM_ID",
+            "ITEM_NAME",
+            "RARITY",
+            "PRICE"
+          ],
+          "rows": [
+            [
+              0,
+              "ITEM_A",
+              "RARE",
+              10000
+            ],
+            [
+              1,
+              "ITEM_B",
+              "RARE",
+              9000
+            ],
+            [
+              2,
+              "ITEM_C",
+              "LEGEND",
+              11000
+            ],
+            [
+              3,
+              "ITEM_D",
+              "RARE",
+              10000
+            ],
+            [
+              4,
+              "ITEM_E",
+              "RARE",
+              12000
+            ]
+          ]
+        },
+        "ITEM_TREE": {
+          "columns": [
+            "ITEM_ID",
+            "PARENT_ITEM_ID"
+          ],
+          "rows": [
+            [
+              0,
+              null
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ITEM_ID",
+          "ITEM_NAME",
+          "RARITY"
+        ],
+        "rows": [
+          [
+            4,
+            "ITEM_E",
+            "RARE"
+          ],
+          [
+            3,
+            "ITEM_D",
+            "RARE"
+          ],
+          [
+            2,
+            "ITEM_C",
+            "LEGEND"
+          ],
+          [
+            1,
+            "ITEM_B",
+            "RARE"
+          ]
+        ]
+      }
+    }
+  ]
+}

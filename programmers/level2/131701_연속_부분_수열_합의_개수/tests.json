@@ -1,0 +1,28 @@
+{
+  "id": 131701,
+  "title": "연속 부분 수열 합의 개수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/131701?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "elements"
+  ],
+  "starter": "def solution(elements):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          7,
+          9,
+          1,
+          1,
+          4
+        ]
+      ],
+      "expected": 18
+    }
+  ]
+}

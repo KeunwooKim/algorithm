@@ -1,0 +1,188 @@
+{
+  "id": 59412,
+  "title": "입양 시각 구하기(1)",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/59412?language=mysql",
+  "level": 2,
+  "part": "GROUP BY",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 입력하세요\nSELECT",
+  "schemas": [
+    {
+      "name": "ANIMAL_OUTS",
+      "columns": [
+        {
+          "name": "ANIMAL_ID",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "ANIMAL_TYPE",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        },
+        {
+          "name": "DATETIME",
+          "type": "DATETIME",
+          "nullable": false
+        },
+        {
+          "name": "NAME",
+          "type": "VARCHAR(N)",
+          "nullable": true
+        },
+        {
+          "name": "SEX_UPON_OUTCOME",
+          "type": "VARCHAR(N)",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ANIMAL_OUTS": {
+          "columns": [
+            "ANIMAL_ID",
+            "ANIMAL_TYPE",
+            "DATETIME",
+            "NAME",
+            "SEX_UPON_OUTCOME"
+          ],
+          "rows": [
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "HOUR",
+          "COUNT"
+        ],
+        "rows": [
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            2
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": 1844,
+  "title": "게임 맵 최단거리",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/1844?language=python3",
+  "level": 2,
+  "part": "깊이/너비 우선 탐색(DFS/BFS)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "maps"
+  ],
+  "starter": "def solution(maps):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": 11
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": -1
+    }
+  ]
+}

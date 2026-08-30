@@ -1,0 +1,29 @@
+{
+  "id": 49993,
+  "title": "스킬트리",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/49993?language=python3",
+  "level": 2,
+  "part": "Summer/Winter Coding(~2018)",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "skill",
+    "skill_trees"
+  ],
+  "starter": "def solution(skill, skill_trees):\n    answer = -1\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "CBD",
+        [
+          "BACDE",
+          "CBADF",
+          "AECB",
+          "BDA"
+        ]
+      ],
+      "expected": 2
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": 135807,
+  "title": "숫자 카드 나누기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/135807?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "arrayA",
+    "arrayB"
+  ],
+  "starter": "def solution(arrayA, arrayB):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          10,
+          17
+        ],
+        [
+          5,
+          20
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          10,
+          20
+        ],
+        [
+          5,
+          17
+        ]
+      ],
+      "expected": 10
+    },
+    {
+      "args": [
+        [
+          14,
+          35,
+          119
+        ],
+        [
+          18,
+          30,
+          102
+        ]
+      ],
+      "expected": 7
+    }
+  ]
+}

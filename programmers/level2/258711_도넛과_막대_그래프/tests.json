@@ -1,0 +1,116 @@
+{
+  "id": 258711,
+  "title": "도넛과 막대 그래프",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/258711?language=python3",
+  "level": 2,
+  "part": "2024 KAKAO WINTER INTERNSHIP",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "edges"
+  ],
+  "starter": "def solution(edges):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "expected": [
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            4,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            3,
+            8
+          ]
+        ]
+      ],
+      "expected": [
+        4,
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": 301647,
+  "title": "부모의 형질을 모두 가지는 대장균 찾기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/301647?language=mysql",
+  "level": 2,
+  "part": "SELECT",
+  "category": "database",
+  "language": "mysql",
+  "starter": "-- 코드를 작성해주세요",
+  "schemas": [
+    {
+      "name": "ECOLI_DATA",
+      "columns": [
+        {
+          "name": "ID",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "PARENT_ID",
+          "type": "INTEGER",
+          "nullable": true
+        },
+        {
+          "name": "SIZE_OF_COLONY",
+          "type": "INTEGER",
+          "nullable": false
+        },
+        {
+          "name": "DIFFERENTIATION_DATE",
+          "type": "DATE",
+          "nullable": false
+        },
+        {
+          "name": "GENOTYPE",
+          "type": "INTEGER",
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "tables": {
+        "ECOLI_DATA": {
+          "columns": [
+            "ID",
+            "PARENT_ID",
+            "SIZE_OF_COLONY",
+            "DIFFERENTIATION_DATE",
+            "GENOTYPE"
+          ],
+          "rows": [
+            [
+              1,
+              null,
+              10,
+              "2019/01/01",
+              1
+            ],
+            [
+              2,
+              1,
+              2,
+              "2019/01/01",
+              1
+            ],
+            [
+              3,
+              1,
+              100,
+              "2020/01/01",
+              3
+            ],
+            [
+              4,
+              2,
+              16,
+              "2020/01/01",
+              2
+            ],
+            [
+              5,
+              4,
+              17,
+              "2020/01/01",
+              8
+            ],
+            [
+              6,
+              3,
+              101,
+              "2021/01/01",
+              5
+            ],
+            [
+              7,
+              2,
+              101,
+              "2022/01/01",
+              5
+            ],
+            [
+              8,
+              6,
+              1,
+              "2022/01/01",
+              13
+            ]
+          ]
+        }
+      },
+      "expected": {
+        "columns": [
+          "ID",
+          "GENOTYPE",
+          "PARENT_GENOTYPE"
+        ],
+        "rows": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            7,
+            5,
+            1
+          ],
+          [
+            8,
+            13,
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

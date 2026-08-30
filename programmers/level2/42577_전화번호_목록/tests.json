@@ -1,0 +1,48 @@
+{
+  "id": 42577,
+  "title": "전화번호 목록",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42577?language=python3",
+  "level": 2,
+  "part": "해시",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "phone_book"
+  ],
+  "starter": "def solution(phone_book):\n    answer = True\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          "119",
+          "97674223",
+          "1195524421"
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        [
+          "123",
+          "456",
+          "789"
+        ]
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        [
+          "12",
+          "123",
+          "1235",
+          "567",
+          "88"
+        ]
+      ],
+      "expected": false
+    }
+  ]
+}

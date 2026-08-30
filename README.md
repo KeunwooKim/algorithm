@@ -32,7 +32,7 @@ python scripts/run_tests.py --all        # 빈 스텁 포함
 │           ├── solution.sql
 │           └── tests.json
 ├── scripts/
-│   ├── fetch_level1.py   # 목록·샘플 테스트 다시 받기
+│   ├── fetch_problems.py # 레벨별 목록·샘플 테스트 받기
 │   └── run_tests.py      # 로컬 채점
 └── templates/
 ```
@@ -42,8 +42,10 @@ python scripts/run_tests.py --all        # 빈 스텁 포함
 ## 문제 다시 받기
 
 ```bash
-python scripts/fetch_level1.py           # 캐시 사용
-python scripts/fetch_level1.py --refresh # 프로그래머스에서 다시 받기
+python scripts/fetch_problems.py             # Level 1 (캐시 사용)
+python scripts/fetch_problems.py --level 2   # Level 2
+python scripts/fetch_problems.py --level 1 2 # 여러 레벨
+python scripts/fetch_problems.py --level 2 --refresh # 다시 받기
 ```
 
 이미 수정한 `solution.py` / `solution.sql`은 덮어쓰지 않습니다.

@@ -1,0 +1,46 @@
+{
+  "id": 60057,
+  "title": "문자열 압축",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/60057?language=python3",
+  "level": 2,
+  "part": "2020 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "aabbaccc"
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        "ababcdcdababcdcd"
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        "abcabcdede"
+      ],
+      "expected": 8
+    },
+    {
+      "args": [
+        "abcabcabcabcdededededede"
+      ],
+      "expected": 14
+    },
+    {
+      "args": [
+        "xababcdcdababcdcd"
+      ],
+      "expected": 17
+    }
+  ]
+}

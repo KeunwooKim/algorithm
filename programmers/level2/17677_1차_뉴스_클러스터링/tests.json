@@ -1,0 +1,16 @@
+{
+  "id": 17677,
+  "title": "[1차] 뉴스 클러스터링",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/17677?language=python3",
+  "level": 2,
+  "part": "2018 KAKAO BLIND RECRUITMENT",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "str1",
+    "str2"
+  ],
+  "starter": "def solution(str1, str2):\n    answer = 0\n    return answer",
+  "cases": []
+}

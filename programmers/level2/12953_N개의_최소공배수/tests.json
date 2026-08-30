@@ -1,0 +1,37 @@
+{
+  "id": 12953,
+  "title": "N개의 최소공배수",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12953?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "arr"
+  ],
+  "starter": "def solution(arr):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          2,
+          6,
+          8,
+          14
+        ]
+      ],
+      "expected": 168
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 6
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": 64065,
+  "title": "튜플",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/64065?language=python3",
+  "level": 2,
+  "part": "2019 카카오 개발자 겨울 인턴십",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "{{2},{2,1},{2,1,3},{2,1,3,4}}"
+      ],
+      "expected": [
+        2,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "args": [
+        "{{1,2,3},{2,1},{1,2,4,3},{2}}"
+      ],
+      "expected": [
+        2,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "args": [
+        "{{20,111},{111}}"
+      ],
+      "expected": [
+        111,
+        20
+      ]
+    },
+    {
+      "args": [
+        "{{123}}"
+      ],
+      "expected": [
+        123
+      ]
+    },
+    {
+      "args": [
+        "{{4,2,3},{3},{2,3,4,1},{2,3}}"
+      ],
+      "expected": [
+        3,
+        2,
+        4,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": 42747,
+  "title": "H-Index",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42747?language=python3",
+  "level": 2,
+  "part": "정렬",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "citations"
+  ],
+  "starter": "def solution(citations):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          3,
+          0,
+          6,
+          1,
+          5
+        ]
+      ],
+      "expected": 3
+    }
+  ]
+}

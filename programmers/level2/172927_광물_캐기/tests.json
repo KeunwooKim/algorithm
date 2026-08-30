@@ -1,0 +1,60 @@
+{
+  "id": 172927,
+  "title": "광물 캐기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/172927?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "picks",
+    "minerals"
+  ],
+  "starter": "def solution(picks, minerals):\n    answer = 0\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          "diamond",
+          "diamond",
+          "diamond",
+          "iron",
+          "iron",
+          "diamond",
+          "iron",
+          "stone"
+        ]
+      ],
+      "expected": 12
+    },
+    {
+      "args": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          "diamond",
+          "diamond",
+          "diamond",
+          "diamond",
+          "diamond",
+          "iron",
+          "iron",
+          "iron",
+          "iron",
+          "iron",
+          "diamond"
+        ]
+      ],
+      "expected": 50
+    }
+  ]
+}

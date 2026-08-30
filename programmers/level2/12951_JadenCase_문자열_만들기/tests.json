@@ -1,0 +1,28 @@
+{
+  "id": 12951,
+  "title": "JadenCase 문자열 만들기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12951?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = ''\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "3people unFollowed me"
+      ],
+      "expected": "3people Unfollowed Me"
+    },
+    {
+      "args": [
+        "for the last week"
+      ],
+      "expected": "For The Last Week"
+    }
+  ]
+}

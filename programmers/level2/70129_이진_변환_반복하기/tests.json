@@ -1,0 +1,43 @@
+{
+  "id": 70129,
+  "title": "이진 변환 반복하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/70129?language=python3",
+  "level": 2,
+  "part": "월간 코드 챌린지 시즌1",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "s"
+  ],
+  "starter": "def solution(s):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        "110010101001"
+      ],
+      "expected": [
+        3,
+        8
+      ]
+    },
+    {
+      "args": [
+        "01110"
+      ],
+      "expected": [
+        3,
+        3
+      ]
+    },
+    {
+      "args": [
+        "1111111"
+      ],
+      "expected": [
+        4,
+        1
+      ]
+    }
+  ]
+}

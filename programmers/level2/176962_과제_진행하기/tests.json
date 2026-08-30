@@ -1,0 +1,100 @@
+{
+  "id": 176962,
+  "title": "과제 진행하기",
+  "url": "https://school.programmers.co.kr/learn/courses/30/lessons/176962?language=python3",
+  "level": 2,
+  "part": "연습문제",
+  "category": "algorithm",
+  "language": "python3",
+  "interface": "function",
+  "params": [
+    "plans"
+  ],
+  "starter": "def solution(plans):\n    answer = []\n    return answer",
+  "cases": [
+    {
+      "args": [
+        [
+          [
+            "korean",
+            "11:40",
+            "30"
+          ],
+          [
+            "english",
+            "12:10",
+            "20"
+          ],
+          [
+            "math",
+            "12:30",
+            "40"
+          ]
+        ]
+      ],
+      "expected": [
+        "korean",
+        "english",
+        "math"
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            "science",
+            "12:40",
+            "50"
+          ],
+          [
+            "music",
+            "12:20",
+            "40"
+          ],
+          [
+            "history",
+            "14:00",
+            "30"
+          ],
+          [
+            "computer",
+            "12:30",
+            "100"
+          ]
+        ]
+      ],
+      "expected": [
+        "science",
+        "history",
+        "computer",
+        "music"
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            "aaa",
+            "12:00",
+            "20"
+          ],
+          [
+            "bbb",
+            "12:10",
+            "30"
+          ],
+          [
+            "ccc",
+            "12:40",
+            "10"
+          ]
+        ]
+      ],
+      "expected": [
+        "bbb",
+        "ccc",
+        "aaa"
+      ]
+    }
+  ]
+}
