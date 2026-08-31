@@ -29,8 +29,9 @@ from pg_common import (  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="프로그래머스 Level 1 로컬 테스트")
+    parser = argparse.ArgumentParser(description="프로그래머스 로컬 테스트")
     parser.add_argument("ids", nargs="*", help="문제 번호 (없으면 전체)")
+    parser.add_argument("--level", type=int, default=1, help="채점할 레벨 (기본 1)")
     parser.add_argument("--all", action="store_true", help="아직 안 푼 스텁도 실행")
     parser.add_argument("--sql", action="store_true", help="SQL 문제만")
     parser.add_argument("--python", action="store_true", help="Python 문제만")
@@ -125,9 +126,9 @@ def main() -> int:
 
     roots = []
     if args.python:
-        roots.append(PROGRAMMERS_ROOT / "level1")
+        roots.append(PROGRAMMERS_ROOT / f"level{args.level}")
     if args.sql:
-        roots.append(PROGRAMMERS_ROOT / "sql" / "level1")
+        roots.append(PROGRAMMERS_ROOT / "sql" / f"level{args.level}")
 
     passed = failed = skipped = 0
     failures = []

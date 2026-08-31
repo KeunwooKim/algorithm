@@ -7,8 +7,10 @@ Level 1 Python3 + MySQL 문제와 **입출력 예 테스트케이스**를 받아
 ## 로컬 테스트
 
 ```bash
-python scripts/run_tests.py              # 이미 푼 문제만
+python scripts/run_tests.py              # 이미 푼 문제만 (Level 1)
 python scripts/run_tests.py 42576        # 특정 문제
+python scripts/run_tests.py --level 2    # Level 2 채점
+python scripts/run_tests.py --level 2 12909  # Level 2 특정 문제
 python scripts/run_tests.py --python     # Python만
 python scripts/run_tests.py --sql        # SQL만 (SQLite로 예시 데이터 실행)
 python scripts/run_tests.py --all        # 빈 스텁 포함
